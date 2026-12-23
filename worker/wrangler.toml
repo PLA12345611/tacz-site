@@ -1,0 +1,13 @@
+name = "tacz-site"
+main = "index.js"
+compatibility_date = "2025-01-01"
+
+[assets]
+directory = "../public"
+binding = "ASSETS"
+not_found_handling = "none"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "tacz-hits"
+database_id = "ef54399b-573b-48a5-945a-8ae23f1622a5"

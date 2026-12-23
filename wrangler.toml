@@ -1,0 +1,8 @@
+name = "tacz-site"
+pages_build_output_dir = "public"
+compatibility_date = "2025-01-01"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "tacz-hits"
+database_id = "ef54399b-573b-48a5-945a-8ae23f1622a5"

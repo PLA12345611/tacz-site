@@ -1,0 +1,17 @@
+# TaCZ 模组小站
+
+> 个人的 TaCZ（Timeless and Classics Zero）模组导航站，面向手机兼容层（ZalithLauncher / PojavLauncher）的 Minecraft Java 玩家。本站不托管文件，全部链接跳转原始发布页。
+
+## 页面
+
+- [首页](https://tacz-site.pages.dev/): 模组卡片列表，可按分类筛选与搜索
+- [关于](https://tacz-site.pages.dev/about): 站点说明
+
+## 数据
+
+- [mods.json](https://tacz-site.pages.dev/mods.json): 全部模组条目（名称 / 分类 / 版本 / 作者 / 标签 / 描述 / 下载链接）
+
+## 说明
+
+- 下载链接直接跳转 CurseForge / Modrinth / GitHub 等原始发布页
+- 本站记录访问日志用于爬虫观测测试

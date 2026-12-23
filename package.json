@@ -1,0 +1,15 @@
+{
+  "name": "tacz-site",
+  "version": "1.0.0",
+  "description": "个人 TaCZ 模组导航站 + 爬虫观测蜜罐。",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "wrangler": "^4.177.0"
+  }
+}

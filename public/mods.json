@@ -1,0 +1,40 @@
+{
+  "site": {
+    "name": "TaCZ 模组小站",
+    "tagline": "手机兼容层可用的 TaCZ 模组导航",
+    "notice": "个人模组导航 · 不托管文件 · 访问日志用于爬虫观测测试"
+  },
+  "categories": ["核心", "枪包", "配件", "弹药", "资源包", "依赖库", "其他"],
+  "mods": [
+    {
+      "name": "TaCZ（Timeless and Classics Zero）",
+      "category": "核心",
+      "version": "",
+      "author": "",
+      "size": "",
+      "tags": ["枪械", "核心", "示例"],
+      "desc": "枪械模组本体，其他枪包的前置核心。示例条目：下载链接待补。",
+      "url": ""
+    },
+    {
+      "name": "示例枪包",
+      "category": "枪包",
+      "version": "",
+      "author": "",
+      "size": "",
+      "tags": ["枪包", "示例"],
+      "desc": "按 TaCZ 枪包格式收录的扩展内容。示例条目：下载链接待补。",
+      "url": ""
+    },
+    {
+      "name": "示例配件 / 资源包",
+      "category": "其他",
+      "version": "",
+      "author": "",
+      "size": "",
+      "tags": ["示例"],
+      "desc": "配件、弹药、音效、资源包等杂项条目占位。示例条目：下载链接待补。",
+      "url": ""
+    }
+  ]
+}
