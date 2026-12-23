@@ -25,6 +25,7 @@
 
 ```
 public/            静态站点（index.html / mods.json / robots.txt / sitemap.xml / llms.txt）
+public/vendor/     开源前端库（Bootstrap 5 / Bootstrap Icons / Animate.css / AOS）
 functions/         Cloudflare Pages Functions 入口（日志 + 蜜罐 + 静态兜底）
 worker/core.js     核心逻辑：全请求日志（D1）/ UA 分类 / 蜜罐路径
 worker/            Worker 入口（workers.dev）
@@ -38,5 +39,5 @@ tools/report.py    拉取 D1 日志并生成 UA 分类报告
 # 需要 Cloudflare 账号与 API Token（Pages:Edit + D1:Edit）
 export CLOUDFLARE_API_TOKEN=...
 export CLOUDFLARE_ACCOUNT_ID=...
-npx wrangler pages deploy --project-name tacz-site --branch main
+npx wrangler pages deploy --project-name tacz --branch main
 ```
