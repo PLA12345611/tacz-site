@@ -4,12 +4,12 @@
 
 ## 页面
 
-- [首页](https://tacz-site.pages.dev/): 模组卡片列表，可按分类筛选与搜索
-- [关于](https://tacz-site.pages.dev/about): 站点说明
+- [首页](https://tacz.pages.dev/): 模组卡片列表，可按分类筛选与搜索
+- [关于](https://tacz.pages.dev/about): 站点说明
 
 ## 数据
 
-- [mods.json](https://tacz-site.pages.dev/mods.json): 全部模组条目（名称 / 分类 / 版本 / 作者 / 标签 / 描述 / 下载链接）
+- [mods.json](https://tacz.pages.dev/mods.json): 全部模组条目（名称 / 分类 / 版本 / 作者 / 标签 / 描述 / 下载链接）
 
 ## 说明
 

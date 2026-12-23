@@ -1,37 +1,52 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="zh-CN" data-bs-theme="dark">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>关于本站 — TaCZ 模组小站</title>
 <meta name="description" content="TaCZ 模组小站说明：个人模组导航，不托管文件，记录访问日志用于爬虫观测测试。">
+<meta name="theme-color" content="#0d0f12">
 <link rel="icon" href="/assets/logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/vendor/bootstrap/bootstrap.min.css">
+<link rel="stylesheet" href="/vendor/bootstrap-icons/bootstrap-icons.min.css">
+<link rel="stylesheet" href="/vendor/animate.css/animate.min.css">
 <link rel="stylesheet" href="/assets/style.css">
 </head>
 <body>
-<header class="top">
-  <div class="brand">
-    <img src="/assets/logo.svg" alt="" width="38" height="38">
-    <div class="brand-text">
-      <h1>关于本站</h1>
-      <p class="sub">TaCZ 模组小站</p>
+<div class="page-glow" aria-hidden="true"></div>
+
+<header class="site-header">
+  <div class="container">
+    <div class="hero animate__animated animate__fadeInDown">
+      <div class="hero-cover" aria-hidden="true"></div>
+      <div class="d-flex align-items-center gap-3 position-relative">
+        <img class="brand-logo" src="/assets/logo.svg" alt="TaCZ" width="56" height="56">
+        <div class="min-w-0">
+          <h1 class="h2 fw-bold mb-1">关于本站</h1>
+          <p class="text-secondary mb-0 small">TaCZ 模组小站</p>
+        </div>
+      </div>
     </div>
   </div>
 </header>
 
-<main class="prose">
-  <p>这是一个个人的 <strong>TaCZ（Timeless and Classics Zero）</strong> 模组导航站，方便在手机上玩 Minecraft 时快速找到模组的原始下载页。</p>
-  <ul>
-    <li>本站<strong>不托管任何文件</strong>，每个下载按钮都直接跳转到原始发布页（CurseForge / Modrinth / GitHub 等）。</li>
-    <li>模组条目由站长手工整理，可能滞后于上游更新。</li>
-    <li>本站同时用于<strong>爬虫观测测试</strong>：所有请求会记录 IP、User-Agent、路径、时间等信息用于统计研究；不采集任何个人身份信息，也不出售数据。</li>
-    <li>如果某条链接失效或侵权，请联系站长移除。</li>
-  </ul>
-  <p><a href="/">← 返回首页</a></p>
+<main class="container py-4">
+  <div class="prose-card animate__animated animate__fadeInUp">
+    <p>这是一个个人的 <strong>TaCZ（Timeless and Classics Zero）</strong> 模组导航站，方便在手机上用兼容层（ZalithLauncher / PojavLauncher）玩 Minecraft Java 版时快速找到模组的原始下载页。</p>
+    <ul class="text-secondary">
+      <li>本站<strong>不托管任何文件</strong>，每个下载按钮都直接跳转到原始发布页（CurseForge / Modrinth / GitHub 等）。</li>
+      <li>模组条目由站长手工整理，可能滞后于上游更新。</li>
+      <li>本站同时用于<strong>爬虫观测测试</strong>：所有请求会记录 IP、User-Agent、路径、时间等信息用于统计研究；不采集任何个人身份信息，也不出售数据。</li>
+      <li>如果某条链接失效或侵权，请联系站长移除。</li>
+    </ul>
+    <a class="btn btn-warning btn-sm fw-semibold" href="/"><i class="bi bi-arrow-left me-1"></i>返回首页</a>
+  </div>
 </main>
 
-<footer class="foot">
-  <p class="tiny">访问日志（IP / UA / 路径）会被记录，用于爬虫观测测试。</p>
+<footer class="site-footer">
+  <div class="container text-center">
+    <p class="mb-0 small text-secondary">访问日志（IP / UA / 路径）会被记录，用于爬虫观测测试。</p>
+  </div>
 </footer>
 </body>
 </html>

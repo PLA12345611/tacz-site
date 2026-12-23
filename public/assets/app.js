@@ -1,5 +1,6 @@
 (function () {
   var state = { data: null, cat: "全部", q: "" };
+  var CAT_CLASSES = ["text-bg-primary", "text-bg-success", "text-bg-info", "text-bg-warning", "text-bg-danger", "text-bg-secondary"];
 
   function esc(s) {
     return String(s == null ? "" : s)
@@ -10,14 +11,19 @@
       .replace(/'/g, "&#39;");
   }
 
+  function catClass(cat) {
+    var idx = (state.data.categories || []).indexOf(cat);
+    return CAT_CLASSES[(idx < 0 ? 0 : idx) % CAT_CLASSES.length];
+  }
+
   function renderChips() {
     var cats = ["全部"].concat(state.data.categories || []);
     var box = document.getElementById("chips");
     box.innerHTML = "";
     cats.forEach(function (c) {
       var b = document.createElement("button");
-      b.className = "chip" + (c === state.cat ? " on" : "");
       b.type = "button";
+      b.className = "btn btn-sm rounded-pill " + (c === state.cat ? "btn-warning" : "btn-outline-secondary");
       b.textContent = c;
       b.addEventListener("click", function () {
         state.cat = c;
@@ -41,39 +47,65 @@
       return hay.indexOf(q) >= 0;
     });
 
-    list.innerHTML = hit.map(function (m) {
-      var tags = (m.tags || []).map(function (t) { return '<span class="tag">#' + esc(t) + "</span>"; }).join("");
+    list.innerHTML = hit.map(function (m, i) {
+      var tags = (m.tags || []).map(function (t) {
+        return '<span class="mod-tag">#' + esc(t) + "</span>";
+      }).join(" ");
       var meta = [m.author ? "by " + m.author : "", m.size || ""].filter(Boolean).join(" · ");
       var btn = m.url
-        ? '<a class="btn" href="' + esc(m.url) + '" target="_blank" rel="noopener nofollow">下载 ↗</a>'
-        : '<span class="btn pending">待补</span>';
-      return '<article class="card">'
-        + '<div class="card-head"><h2>' + esc(m.name) + "</h2>"
-        + (m.version ? '<span class="ver">' + esc(m.version) + "</span>" : "") + "</div>"
-        + '<p class="desc">' + esc(m.desc || "") + "</p>"
-        + '<div class="tags">' + tags + "</div>"
-        + '<div class="card-foot"><span class="meta">' + esc(meta) + "</span>" + btn + "</div>"
-        + "</article>";
+        ? '<a class="btn btn-warning btn-sm fw-semibold flex-shrink-0" href="' + esc(m.url) + '" target="_blank" rel="noopener nofollow"><i class="bi bi-box-arrow-up-right me-1"></i>下载</a>'
+        : '<span class="btn btn-outline-secondary btn-sm flex-shrink-0 disabled"><i class="bi bi-hourglass-split me-1"></i>待补</span>';
+      var delay = (i % 6) * 50;
+
+      return '<div class="col-12 col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="' + delay + '">'
+        + '<article class="card mod-card h-100">'
+        + '<div class="card-body d-flex flex-column">'
+        + '<div class="d-flex align-items-start gap-2 mb-2">'
+        + '<h2 class="h6 fw-semibold mb-0 card-title">' + esc(m.name) + "</h2>"
+        + (m.version ? '<span class="badge text-bg-secondary ms-auto flex-shrink-0">' + esc(m.version) + "</span>" : "")
+        + "</div>"
+        + '<div class="d-flex flex-wrap align-items-center gap-1 mb-2">'
+        + '<span class="badge ' + catClass(m.category) + '">' + esc(m.category || "其他") + "</span>"
+        + tags
+        + "</div>"
+        + '<p class="card-text small text-secondary mb-3">' + esc(m.desc || "") + "</p>"
+        + '<div class="mt-auto d-flex align-items-center gap-2 pt-1">'
+        + '<span class="mod-meta small text-truncate">' + esc(meta) + "</span>"
+        + btn
+        + "</div>"
+        + "</div></article></div>";
     }).join("");
 
     empty.hidden = hit.length > 0;
+    if (window.AOS) window.AOS.refreshHard();
   }
+
+  document.addEventListener("DOMContentLoaded", function () {
+    if (window.AOS) {
+      window.AOS.init({ once: true, duration: 500, easing: "ease-out-cubic", offset: 40 });
+    }
+  });
 
   fetch("/mods.json")
     .then(function (r) { return r.json(); })
     .then(function (d) {
       state.data = d;
-      document.title = d.site && d.site.name ? d.site.name : document.title;
       if (d.site && d.site.name) {
-        var h1 = document.querySelector(".brand-text h1");
+        document.title = d.site.name;
+        var h1 = document.querySelector(".hero h1");
         if (h1) h1.textContent = d.site.name;
       }
+      var mc = document.getElementById("mod-count");
+      var cc = document.getElementById("cat-count");
+      if (mc) mc.textContent = (d.mods || []).length;
+      if (cc) cc.textContent = (d.categories || []).length;
       renderChips();
       renderList();
     })
     .catch(function () {
-      document.getElementById("empty").hidden = false;
-      document.getElementById("empty").textContent = "模组列表加载失败";
+      var empty = document.getElementById("empty");
+      empty.hidden = false;
+      empty.querySelector("p").textContent = "模组列表加载失败";
     });
 
   document.getElementById("q").addEventListener("input", function (e) {

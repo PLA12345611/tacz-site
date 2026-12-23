@@ -5,5 +5,5 @@ Disallow: /admin
 Disallow: /api/internal
 Disallow: /_private
 
-Sitemap: https://tacz-site.pages.dev/sitemap.xml
-# LLMs: https://tacz-site.pages.dev/llms.txt
+Sitemap: https://tacz.pages.dev/sitemap.xml
+# LLMs: https://tacz.pages.dev/llms.txt

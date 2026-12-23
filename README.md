@@ -1,6 +1,6 @@
 # TaCZ 模组小站
 
-在线地址：**https://tacz-site.pages.dev**
+在线地址：**https://tacz.pages.dev**
 
 个人维护的 [TaCZ（Timeless and Classics Zero）](https://www.curseforge.com/minecraft/mc-mods/timeless-and-classics-zero) 模组导航站，方便在手机上用兼容层（ZalithLauncher / PojavLauncher）玩 Minecraft Java 版时快速找到模组的原始下载页。
 
@@ -8,7 +8,7 @@
 
 - 移动端卡片式模组列表，支持分类筛选与关键字搜索
 - 下载按钮直达原始发布页（CurseForge / Modrinth / GitHub 等），**本站不托管任何文件**
-- 模组数据以 JSON 提供：https://tacz-site.pages.dev/mods.json
+- 模组数据以 JSON 提供：https://tacz.pages.dev/mods.json
 
 ## 分类
 
@@ -18,8 +18,8 @@
 
 本站同时用于**爬虫观测测试**：所有请求（时间 / IP / User-Agent / 路径 / 国家）会写入日志用于统计研究，不采集任何个人身份信息，也不出售数据。
 
-- 站点地图：https://tacz-site.pages.dev/sitemap.xml
-- AI 说明：https://tacz-site.pages.dev/llms.txt
+- 站点地图：https://tacz.pages.dev/sitemap.xml
+- AI 说明：https://tacz.pages.dev/llms.txt
 
 ## 源码结构
 
