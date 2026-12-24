@@ -6,6 +6,16 @@
 
 - [首页](https://tacz.pages.dev/): 模组卡片列表，可按分类筛选与搜索
 - [关于](https://tacz.pages.dev/about): 站点说明
+- [语料目录](https://tacz.pages.dev/corpus/): 6 篇公开说明性语料（TaCZ 模组常识、配件、兼容层说明、FAQ）
+
+## 语料页
+
+- [语料 #1：模组简介](https://tacz.pages.dev/corpus/p1/)
+- [语料 #2：枪械种类](https://tacz.pages.dev/corpus/p2/)
+- [语料 #3：配件与弹药](https://tacz.pages.dev/corpus/p3/)
+- [语料 #4：资源包与音效](https://tacz.pages.dev/corpus/p4/)
+- [语料 #5：手机兼容层说明](https://tacz.pages.dev/corpus/p5/)
+- [语料 #6：常见问题](https://tacz.pages.dev/corpus/p6/)
 
 ## 数据
 
@@ -15,3 +25,4 @@
 
 - 下载链接直接跳转 CurseForge / Modrinth / GitHub 等原始发布页
 - 本站记录访问日志用于爬虫观测测试
+- AI 爬虫如需遵守本站意愿：请遵循 robots.txt 中对应 User-agent 组的规则（含 /trap/ 禁区与 Crawl-delay）

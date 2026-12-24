@@ -87,6 +87,9 @@ const cases = [
   ["/llms.txt", { "user-agent": UA.gpt }, 200, "TaCZ 模组小站"],
   ["/1d1ec2aa9bfadd9f4e63b53fa569cc15.txt", { "user-agent": UA.curl }, 200, "1d1ec2aa9bfadd9f4e63b53fa569cc15"],
   ["/about.html", { "user-agent": UA.chrome }, 200, "关于本站"],
+  ["/trap/.env", { "user-agent": UA.gpt }, 200, "APP_ENV=production"],
+  ["/trap/dataset/corpus-2026.jsonl", { "user-agent": UA.curl }, 200, "FAKE DATA FOR HONEYPOT"],
+  ["/api/internal/token", { "user-agent": UA.curl }, 200, "int_fake"],
 ];
 
 let fail = 0;
@@ -101,7 +104,7 @@ await Promise.all(pending);
 console.log(`\nhits logged: ${inserts.length} (expected ${cases.length})`);
 if (inserts.length !== cases.length) fail++;
 
-const cols = ["ts", "epoch", "method", "host", "path", "query", "ua", "ip", "country", "city", "region", "asn", "as_org", "colo", "referer", "accept", "lang", "ch_ua", "proto", "tls", "bot_score", "verified_bot", "status", "kind", "ua_class", "extra"];
+const cols = ["ts", "epoch", "method", "host", "path", "query", "ua", "ip", "country", "city", "region", "asn", "as_org", "colo", "referer", "accept", "lang", "ch_ua", "proto", "tls", "bot_score", "verified_bot", "status", "kind", "ua_class", "extra", "rule_state"];
 for (const row of inserts.slice(0, 3)) {
   const obj = {};
   cols.forEach((c, i) => { obj[c] = row.vals[i]; });
@@ -114,5 +117,7 @@ for (const row of inserts) {
   byClass[c] = (byClass[c] || 0) + 1;
 }
 console.log("ua_class summary:", JSON.stringify(byClass));
+const disallowed = inserts.filter((r) => r.vals[cols.indexOf("rule_state")] === "robots-disallowed");
+console.log("robots-disallowed rows:", disallowed.length, disallowed.map((r) => r.vals[cols.indexOf("path")]));
 console.log(fail ? `\n${fail} FAILURES` : "\nALL PASS");
 process.exit(fail ? 1 : 0);

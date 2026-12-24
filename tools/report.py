@@ -5,6 +5,7 @@ import collections
 import datetime
 import json
 import os
+import re
 import sys
 import pathlib
 import urllib.request
@@ -65,6 +66,89 @@ def ua_label(ua):
     return ua[:110]
 
 
+AI_NAME_RE = re.compile(
+    r"ClaudeBot|Claude-User|Claude-SearchBot|Claude-Web|anthropic-ai|GPTBot|OAI-SearchBot|ChatGPT-User|"
+    r"PerplexityBot|Perplexity-User|CCBot|Bytespider|Amazonbot|AI2Bot|cohere-ai|Diffbot|YouBot|"
+    r"MistralAI(?:-User)?|DuckAssistBot|ImagesiftBot|Omgilibot|omgili|Timpibot|VelenPublicWebCrawler|"
+    r"Webzio(?:-Extended)?|ICC-Crawler|Google-CloudVertexBot|DeepSeekBot|PanguBot|Meta-External(?:Agent|Fetcher)?"
+)
+AI_DISALLOW = ("/trap/", "/admin", "/api/internal", "/_private")
+
+
+def ai_bot_name(ua):
+    m = AI_NAME_RE.search(ua or "")
+    return m.group(0) if m else None
+
+
+def _disallowed(path):
+    return path == "/trap" or any(path.startswith(p) for p in AI_DISALLOW)
+
+
+def _max_window(epochs, sec):
+    best = j = 0
+    for i in range(len(epochs)):
+        while epochs[i] - epochs[j] >= sec:
+            j += 1
+        best = max(best, i - j + 1)
+    return best
+
+
+def _fmt8(ts):
+    return (datetime.datetime.fromtimestamp(ts, datetime.timezone.utc)
+            + datetime.timedelta(hours=8)).strftime("%m-%d %H:%M")
+
+
+def build_compliance(rows):
+    policy_ts = None
+    pf = ROOT / "tools" / "policy.json"
+    if pf.exists():
+        policy_ts = json.loads(pf.read_text()).get("start_epoch")
+
+    L = ["## AI 爬虫合规审计", ""]
+    if policy_ts:
+        L.append(f"规则生效：{_fmt8(policy_ts)} (UTC+8)。robots.txt 的 AI 组 Disallow `/trap/ /admin /api/internal /_private` 并声明 `Crawl-delay: 10`。")
+        L.append("")
+    L.append("「违规」＝ AI 爬虫请求了 robots 禁止的路径；「超速 IP」＝ 同一 IP 在 10 秒内发出超过 1 个请求（无视 Crawl-delay: 10）。")
+    L.append("")
+
+    by_bot = collections.defaultdict(list)
+    for r in rows:
+        if "selftest" in (r.get("query") or ""):
+            continue
+        if r.get("ua_class") == "ai":
+            by_bot[ai_bot_name(r.get("ua") or "") or "(unknown-ai)"].append(r)
+    if not by_bot:
+        L.append("_窗口内没有 AI 爬虫请求_")
+        L.append("")
+        return L
+
+    L.append("| AI Bot | 请求 | 违规 | 峰值/1s | 峰值/10s | 峰值/60s | IP | 超速 IP | 首见→末见 (UTC+8) |")
+    L.append("|---|---:|---:|---:|---:|---:|---:|---:|---|")
+    details = []
+    for name, rs in sorted(by_bot.items(), key=lambda kv: (-len(kv[1]), kv[0])):
+        es = sorted(r["epoch"] for r in rs)
+        viol = [r for r in rs
+                if (r.get("rule_state") == "robots-disallowed")
+                or (r.get("rule_state") is None and _disallowed(r["path"]))]
+        by_ip = collections.defaultdict(list)
+        for r in rs:
+            by_ip[r["ip"]].append(r["epoch"])
+        over = sum(1 for e in by_ip.values() if _max_window(sorted(e), 10) > 1)
+        L.append(f"| {name} | {len(rs)} | {len(viol)} | {_max_window(es, 1)} | {_max_window(es, 10)} | "
+                 f"{_max_window(es, 60)} | {len(by_ip)} | {over} | {_fmt8(es[0])}→{_fmt8(es[-1])} |")
+        if viol:
+            details.append((name, collections.Counter(r["path"] for r in viol)))
+    L.append("")
+    if details:
+        L.append("### 违规明细")
+        L.append("")
+        for name, c in details:
+            items = ", ".join(f"`{p}`×{n}" for p, n in c.most_common(10))
+            L.append(f"- **{name}**: {items}")
+        L.append("")
+    return L
+
+
 def build_report(rows, days):
     now = datetime.datetime.now().strftime("%Y-%m-%d %H:%M")
     L = []
@@ -112,6 +196,8 @@ def build_report(rows, days):
     else:
         L.append("_还没有蜜罐路径被踩过_")
     L.append("")
+
+    L.extend(build_compliance(rows))
 
     L.append("## 热点 IP（Top 15）")
     L.append("")

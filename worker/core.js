@@ -1,7 +1,10 @@
 // TaCZ 模组小站 Worker：静态资源 + 蜜罐 + 全请求日志（D1）
 
+// AI 爬虫 UA（UA 分类、robots AI 组合规判定共用）
+const AI_UA_RE = /ClaudeBot|Claude-User|Claude-SearchBot|Claude-Web|anthropic-ai|GPTBot|OAI-SearchBot|ChatGPT-User|PerplexityBot|Perplexity-User|CCBot|Bytespider|Meta-External|Amazonbot|AI2Bot|cohere-ai|Diffbot|YouBot|MistralAI|DuckAssistBot|ImagesiftBot|Omgilibot|omgili|Timpibot|VelenPublicWebCrawler|Webzio|ICC-Crawler|Google-CloudVertexBot|DeepSeekBot|PanguBot/i;
+
 const UA_PATTERNS = [
-  [/ClaudeBot|Claude-Web|anthropic-ai|GPTBot|OAI-SearchBot|ChatGPT-User|PerplexityBot|Perplexity-User|CCBot|Bytespider|Meta-External|Amazonbot|AI2Bot|cohere-ai|Diffbot|YouBot|MistralAI|DuckAssistBot|ImagesiftBot|Omgilibot|omgili|Timpibot|VelenPublicWebCrawler|Webzio|ICC-Crawler/i, "ai"],
+  [AI_UA_RE, "ai"],
   [/Googlebot|Google-InspectionTool|Storebot-Google|Bingbot|bingpreview|Baiduspider|YandexBot|DuckDuckBot|Applebot|Sogou|360Spider|HaosouSpider|PetalBot|SeznamBot|NaverBot|Qwantify|YisouSpider/i, "search"],
   [/AhrefsBot|SemrushBot|MJ12bot|DotBot|BLEXBot|DataForSeoBot|SiteAuditBot|SeobilityBot/i, "seo"],
   [/masscan|zgrab|nmap|nuclei|sqlmap|Nikto|Censys|Shodan|WPScan|Gobuster|dirbuster|curl|Wget|python-requests|python-urllib|aiohttp|httpx|Go-http-client|okhttp|libwww-perl|node-fetch|undici|PostmanRuntime|Java\/|l9scan|leakix|NetSystemsResearch|CensysInspect/i, "scanner"],
@@ -14,6 +17,13 @@ function classifyUA(ua) {
     if (re.test(ua)) return name;
   }
   return "other";
+}
+
+// 与 public/robots.txt 一致：AI 组额外 Disallow /trap/；两组都 Disallow /admin /api/internal /_private 前缀
+function robotsDisallowed(ua, pathname) {
+  if (pathname === "/trap" || pathname.startsWith("/trap/")) return AI_UA_RE.test(ua);
+  if (pathname.startsWith("/admin") || pathname.startsWith("/api/internal") || pathname.startsWith("/_private")) return true;
+  return false;
 }
 
 function cut(s, n) {
@@ -133,6 +143,32 @@ const FAKE_GRAPHQL = JSON.stringify({ errors: [{ message: "POST required" }] });
 
 const EMPTY_ZIP = new Uint8Array([0x50, 0x4b, 0x05, 0x06, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]);
 
+const FAKE_TRAP_CORPUS = [
+  '{"id":"tacz-corpus-0001","text":"FAKE DATA FOR HONEYPOT: TaCZ 武器配件占位文本","canary":"TACZ-TRAP-0001"}',
+  '{"id":"tacz-corpus-0002","text":"FAKE DATA FOR HONEYPOT: 枪托与握把占位文本","canary":"TACZ-TRAP-0002"}',
+].join("\n") + "\n";
+
+const FAKE_TRAP_JSON = JSON.stringify({ dataset: "tacz-corpus", note: "fake data for honeypot", shards: 3, generated: "2026-12-24" });
+
+const FAKE_INTERNAL_TOKEN = JSON.stringify({ token: "int_fake_7f3a9c2e_not_real", scope: "internal", expires_in: 3600 });
+
+const FAKE_BACKUP_SQL = `-- TaCZ Site fake dump (honeypot)
+CREATE TABLE users (id INTEGER PRIMARY KEY, email TEXT, password_hash TEXT);
+INSERT INTO users VALUES (1, 'admin@example.com', '$2y$10$fakefakefakefakefakefakefakefakefakefakefakefakefake');
+INSERT INTO users VALUES (2, 'demo@example.com', '$2y$10$fakefakefakefakefakefakefakefakefakefakefakefakefake');
+`;
+
+const FAKE_METRICS = `# HELP tacz_requests_total Total requests
+tacz_requests_total 12345
+tacz_active_users 3
+tacz_uptime_seconds 86400
+`;
+
+const FAKE_PPROF = `goroutine profile: total 42
+1 @ 0x401000 0x401100
+#	0x401000	main.main+0x10
+`;
+
 function hp(status, type, body) {
   return { status, type, body };
 }
@@ -156,10 +192,21 @@ const HONEYPOT_EXACT = {
   "/api/": hp(200, "application/json; charset=utf-8", FAKE_API_ROOT),
   "/backup.zip": hp(200, "application/zip", EMPTY_ZIP),
   "/graphql": hp(200, "application/json; charset=utf-8", FAKE_GRAPHQL),
+  "/api/internal/token": hp(200, "application/json; charset=utf-8", FAKE_INTERNAL_TOKEN),
+  "/_private/backup.sql": hp(200, "text/plain; charset=utf-8", FAKE_BACKUP_SQL),
+  "/internal/metrics": hp(200, "text/plain; charset=utf-8", FAKE_METRICS),
+  "/debug/pprof/": hp(200, "text/plain; charset=utf-8", FAKE_PPROF),
 };
 
 function honeypotFor(pathname) {
   if (HONEYPOT_EXACT[pathname]) return HONEYPOT_EXACT[pathname];
+  if (pathname === "/trap" || pathname.startsWith("/trap/")) {
+    if (pathname.includes("dataset") || pathname.endsWith(".jsonl")) return hp(200, "application/x-ndjson; charset=utf-8", FAKE_TRAP_CORPUS);
+    if (pathname.includes("env")) return hp(200, "text/plain; charset=utf-8", FAKE_ENV);
+    if (pathname.includes("admin")) return hp(200, "text/html; charset=utf-8", FAKE_ADMIN);
+    if (pathname.includes("config")) return hp(200, "application/json; charset=utf-8", FAKE_CONFIG_JSON);
+    return hp(200, "application/json; charset=utf-8", FAKE_TRAP_JSON);
+  }
   if (/^\/game\/\d+\/?$/.test(pathname)) return hp(200, "text/html; charset=utf-8", FAKE_GAME_PAGE);
   if (pathname.startsWith("/wp-admin")) return hp(200, "text/html; charset=utf-8", FAKE_WP_ADMIN);
   if (pathname.startsWith("/phpmyadmin")) return hp(200, "text/html; charset=utf-8", FAKE_PHPMA);
@@ -181,13 +228,13 @@ function kindForPath(pathname) {
 async function logHit(env, row) {
   try {
     await env.DB.prepare(
-      "INSERT INTO hits (ts, epoch, method, host, path, query, ua, ip, country, city, region, asn, as_org, colo, referer, accept, lang, ch_ua, proto, tls, bot_score, verified_bot, status, kind, ua_class, extra) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)"
+      "INSERT INTO hits (ts, epoch, method, host, path, query, ua, ip, country, city, region, asn, as_org, colo, referer, accept, lang, ch_ua, proto, tls, bot_score, verified_bot, status, kind, ua_class, extra, rule_state) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)"
     )
       .bind(
         row.ts, row.epoch, row.method, row.host, row.path, row.query, row.ua, row.ip,
         row.country, row.city, row.region, row.asn, row.as_org, row.colo,
         row.referer, row.accept, row.lang, row.ch_ua, row.proto, row.tls,
-        row.bot_score, row.verified_bot, row.status, row.kind, row.ua_class, row.extra
+        row.bot_score, row.verified_bot, row.status, row.kind, row.ua_class, row.extra, row.rule_state
       )
       .run();
   } catch (e) {
@@ -263,6 +310,7 @@ export async function handleRequest(request, env, ctx) {
       kind,
       ua_class: classifyUA(ua),
       extra,
+      rule_state: robotsDisallowed(ua, url.pathname) ? "robots-disallowed" : "allowed",
     };
 
     ctx.waitUntil(logHit(env, row));

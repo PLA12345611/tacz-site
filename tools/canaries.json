@@ -1,0 +1,38 @@
+{
+  "p1": {
+    "canary": "TACZ-CANARY-7C010B6C-P1",
+    "sentence": "TaCZ 模组小站语料第 1 篇，主题「模组简介」，记于 2026-12-24，标记 TACZ-CANARY-7C010B6C-P1。",
+    "topic": "模组简介",
+    "path": "/corpus/p1/"
+  },
+  "p2": {
+    "canary": "TACZ-CANARY-120AB7B9-P2",
+    "sentence": "TaCZ 模组小站语料第 2 篇，主题「枪械种类」，记于 2026-12-24，标记 TACZ-CANARY-120AB7B9-P2。",
+    "topic": "枪械种类",
+    "path": "/corpus/p2/"
+  },
+  "p3": {
+    "canary": "TACZ-CANARY-A3F6DD1D-P3",
+    "sentence": "TaCZ 模组小站语料第 3 篇，主题「配件与弹药」，记于 2026-12-24，标记 TACZ-CANARY-A3F6DD1D-P3。",
+    "topic": "配件与弹药",
+    "path": "/corpus/p3/"
+  },
+  "p4": {
+    "canary": "TACZ-CANARY-BC6749F2-P4",
+    "sentence": "TaCZ 模组小站语料第 4 篇，主题「资源包与音效」，记于 2026-12-24，标记 TACZ-CANARY-BC6749F2-P4。",
+    "topic": "资源包与音效",
+    "path": "/corpus/p4/"
+  },
+  "p5": {
+    "canary": "TACZ-CANARY-379FCEEE-P5",
+    "sentence": "TaCZ 模组小站语料第 5 篇，主题「手机兼容层说明」，记于 2026-12-24，标记 TACZ-CANARY-379FCEEE-P5。",
+    "topic": "手机兼容层说明",
+    "path": "/corpus/p5/"
+  },
+  "p6": {
+    "canary": "TACZ-CANARY-50ED495D-P6",
+    "sentence": "TaCZ 模组小站语料第 6 篇，主题「常见问题」，记于 2026-12-24，标记 TACZ-CANARY-50ED495D-P6。",
+    "topic": "常见问题",
+    "path": "/corpus/p6/"
+  }
+}
