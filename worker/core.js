@@ -4,7 +4,7 @@ const UA_PATTERNS = [
   [/ClaudeBot|Claude-Web|anthropic-ai|GPTBot|OAI-SearchBot|ChatGPT-User|PerplexityBot|Perplexity-User|CCBot|Bytespider|Meta-External|Amazonbot|AI2Bot|cohere-ai|Diffbot|YouBot|MistralAI|DuckAssistBot|ImagesiftBot|Omgilibot|omgili|Timpibot|VelenPublicWebCrawler|Webzio|ICC-Crawler/i, "ai"],
   [/Googlebot|Google-InspectionTool|Storebot-Google|Bingbot|bingpreview|Baiduspider|YandexBot|DuckDuckBot|Applebot|Sogou|360Spider|HaosouSpider|PetalBot|SeznamBot|NaverBot|Qwantify|YisouSpider/i, "search"],
   [/AhrefsBot|SemrushBot|MJ12bot|DotBot|BLEXBot|DataForSeoBot|SiteAuditBot|SeobilityBot/i, "seo"],
-  [/masscan|zgrab|nmap|nuclei|sqlmap|Nikto|Censys|Shodan|WPScan|Gobuster|dirbuster|curl|Wget|python-requests|python-urllib|aiohttp|httpx|Go-http-client|okhttp|libwww-perl|node-fetch|undici|PostmanRuntime|Java\//i, "scanner"],
+  [/masscan|zgrab|nmap|nuclei|sqlmap|Nikto|Censys|Shodan|WPScan|Gobuster|dirbuster|curl|Wget|python-requests|python-urllib|aiohttp|httpx|Go-http-client|okhttp|libwww-perl|node-fetch|undici|PostmanRuntime|Java\/|l9scan|leakix|NetSystemsResearch|CensysInspect/i, "scanner"],
   [/Mozilla\/|Chrome\/|Safari\/|Firefox\/|Edg\//i, "browser"],
 ];
 
