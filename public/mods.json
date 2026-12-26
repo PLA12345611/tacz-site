@@ -719,52 +719,442 @@
       "downloads": 375
     },
     {
-      "name": "重工铸造 · TACZ 官包（网易）",
+      "name": "CIBR 冲锋陷阵：重启（网易「冲锋陷阵」原作）",
       "category": "枪包",
-      "version": "",
-      "author": "红石公司",
+      "version": "1.18.2/1.19.2",
+      "author": "LESHUAN_20",
       "size": "",
       "tags": [
-        "网易",
-        "模组码 5855664"
+        "枪包",
+        "网易原作",
+        "LESHUAN_20"
       ],
-      "desc": "网易我的世界·红石公司「重工铸造」TACZ 官包：获 TaCZ 主创团队授权，2667 人评分 4.6，获取 10W+。游戏内搜模组码 5855664。",
-      "url": "",
+      "desc": "「冲锋陷阵」重制版（Charge into Battle: Reboot），作者 LESHAN_20乐拴（网易版「冲锋陷阵」的原作）；带武器工作台，支持 1.18.2–1.20.1。",
+      "url": "https://www.curseforge.com/minecraft/customization/tacz-charge-into-battle-reboot-pack",
       "source_url": "",
+      "license": "",
+      "icon": "/assets/icons/tacz-charge-into-battle-reboot-pack.png",
+      "downloads": 308394
+    },
+    {
+      "name": "Tacz from Tarkov（网易「麦块夫行动」原作）",
+      "category": "枪包",
+      "version": "1.20.1",
+      "author": "DianDaoFish",
+      "size": "",
+      "tags": [
+        "枪包",
+        "EFT",
+        "网易原作"
+      ],
+      "desc": "《逃离塔科夫》武器包（网易「麦块夫行动 / EFT 战术」的原作），作者 DianDaoFish；需 TaCZ:Arcana + Kotlin for Forge，1.20.1。",
+      "url": "https://www.curseforge.com/minecraft/customization/tacz-tacz-from-tarkov-gunpack",
+      "source_url": "",
+      "license": "",
+      "icon": "/assets/icons/tacz-tacz-from-tarkov-gunpack.png",
+      "downloads": 72212
+    },
+    {
+      "name": "MS-莫比乌斯枪械包（MS-Mobius）",
+      "category": "枪包",
+      "version": "1.18.2/1.19.2",
+      "author": "sf2403",
+      "size": "",
+      "tags": [
+        "枪包",
+        "科幻"
+      ],
+      "desc": "sf2403 的莫比乌斯枪械包：大量未来 / 科幻风格武器与配件。",
+      "url": "https://www.curseforge.com/minecraft/customization/tacz-ms-mobius-gunpack",
+      "source_url": "",
+      "license": "",
+      "icon": "/assets/icons/tacz-ms-mobius-gunpack.png",
+      "downloads": 145358
+    },
+    {
+      "name": "英仙座枪包（Perseus Gun Pack）",
+      "category": "枪包",
+      "version": "1.20.1",
+      "author": "aaanjuinami",
+      "size": "",
+      "tags": [
+        "枪包",
+        "热门"
+      ],
+      "desc": "英仙座（Perseus）：各种游戏里的名枪合集，B 站人气很高。",
+      "url": "https://www.curseforge.com/minecraft/mc-addons/tacz-perseus-gun-pack",
+      "source_url": "",
+      "license": "",
+      "icon": "/assets/icons/tacz-perseus-gun-pack.png",
+      "downloads": 483682
+    },
+    {
+      "name": "Suffuse GunSmoke",
+      "category": "枪包",
+      "version": "1.18.2/1.19.2",
+      "author": "m200_y",
+      "size": "",
+      "tags": [
+        "枪包",
+        "写实"
+      ],
+      "desc": "Suffuse GunSmoke：写实风大枪包（60 万+ 下载）。",
+      "url": "https://www.curseforge.com/minecraft/customization/suffuse-gunsmoke",
+      "source_url": "",
+      "license": "",
+      "icon": "/assets/icons/suffuse-gunsmoke.png",
+      "downloads": 603464
+    },
+    {
+      "name": "Gunpowder Revolution: Great War（一战主题）",
+      "category": "枪包",
+      "version": "1.18/1.18.1",
+      "author": "hamsterbaron",
+      "size": "",
+      "tags": [
+        "枪包",
+        "一战"
+      ],
+      "desc": "一战主题枪包：1850 到一战的武器。",
+      "url": "https://www.curseforge.com/minecraft/customization/tacz-gunpowder-revolution-great-war-gunpack",
+      "source_url": "",
+      "license": "",
+      "icon": "/assets/icons/tacz-gunpowder-revolution-great-war-gunpack.png",
+      "downloads": 393051
+    },
+    {
+      "name": "Classics Reborn（经典重制）",
+      "category": "枪包",
+      "version": "1.18.2/1.19.1",
+      "author": "cima_silchin_warfare",
+      "size": "",
+      "tags": [
+        "枪包"
+      ],
+      "desc": "把 TaC 经典枪械重制的枪包（部分功能需 TaCZ:Arcana）。",
+      "url": "https://www.curseforge.com/minecraft/customization/tacz-classics-reborn",
+      "source_url": "",
+      "license": "",
+      "icon": "/assets/icons/tacz-classics-reborn.png",
+      "downloads": 343180
+    },
+    {
+      "name": "The Division gunpack（全境封锁）",
+      "category": "枪包",
+      "version": "1.18.2/1.19.1",
+      "author": "youde79",
+      "size": "",
+      "tags": [
+        "枪包"
+      ],
+      "desc": "《全境封锁》主题枪包，作者 youde79。",
+      "url": "https://www.curseforge.com/minecraft/customization/tacz-the-division-gunpack",
+      "source_url": "",
+      "license": "",
+      "icon": "/assets/icons/tacz-the-division-gunpack.png",
+      "downloads": 276021
+    },
+    {
+      "name": "Call of Duty Warzone Gunpack（使命召唤战区）",
+      "category": "枪包",
+      "version": "1.18.2/1.19.2",
+      "author": "TuziBeier",
+      "size": "",
+      "tags": [
+        "枪包",
+        "COD"
+      ],
+      "desc": "使命召唤：战区主题枪包（30 万+ 下载），多人合作作品。",
+      "url": "https://www.curseforge.com/minecraft/customization/tacz-call-of-duty-warzone-gunpack",
+      "source_url": "",
+      "license": "",
+      "icon": "/assets/icons/tacz-call-of-duty-warzone-gunpack.png",
+      "downloads": 300727
+    },
+    {
+      "name": "Cyber Armorer（赛博军械师）",
+      "category": "枪包",
+      "version": "1.18.2/1.19.2",
+      "author": "Koei",
+      "size": "",
+      "tags": [
+        "枪包",
+        "赛博朋克"
+      ],
+      "desc": "《赛博朋克 2077》主题枪包（作者 Koei），含不朽武器变体。",
+      "url": "https://www.curseforge.com/minecraft/customization/tacz-cyber-armorer",
+      "source_url": "",
+      "license": "",
+      "icon": "/assets/icons/tacz-cyber-armorer.png",
+      "downloads": 302276
+    },
+    {
+      "name": "Create Armorer（机械动力枪包）",
+      "category": "枪包",
+      "version": "1.18.2/1.19.2",
+      "author": "Koei",
+      "size": "",
+      "tags": [
+        "枪包",
+        "机械动力",
+        "CC 4.0"
+      ],
+      "desc": "机械动力风格的枪包（作者 Koei，CC 4.0 协议）。",
+      "url": "https://www.curseforge.com/minecraft/customization/tacz-create-armorer-koei",
+      "source_url": "",
+      "license": "",
+      "icon": "/assets/icons/tacz-create-armorer-koei.png",
+      "downloads": 212639
+    },
+    {
+      "name": "TTI Gun Pack（作者 Koei）",
+      "category": "枪包",
+      "version": "1.18.2/1.19.2",
+      "author": "Koei",
+      "size": "",
+      "tags": [
+        "枪包"
+      ],
+      "desc": "TTI 枪械包（作者 Koei，26 万下载）。",
+      "url": "https://www.curseforge.com/minecraft/customization/tacz-tti-gunpack-by-koei",
+      "source_url": "",
+      "license": "",
+      "icon": "/assets/icons/tacz-tti-gunpack-by-koei.png",
+      "downloads": 260958
+    },
+    {
+      "name": "CUST-Gunsmith gunpack（EMX 系列）",
+      "category": "枪包",
+      "version": "1.18.2/1.19.2",
+      "author": "sf2403",
+      "size": "",
+      "tags": [
+        "枪包",
+        "EMX",
+        "CC BY-NC 3.0"
+      ],
+      "desc": "EMX / CUST 枪匠系列枪包（sf2403，CC BY-NC 3.0）。",
+      "url": "https://www.curseforge.com/minecraft/customization/tacz-emx-gunsmith-gunpack",
+      "source_url": "",
+      "license": "",
+      "icon": "/assets/icons/tacz-emx-gunsmith-gunpack.png",
+      "downloads": 274147
+    },
+    {
+      "name": "42Labs gunpack",
+      "category": "枪包",
+      "version": "1.20.1",
+      "author": "YuukiREN",
+      "size": "",
+      "tags": [
+        "枪包",
+        "LR"
+      ],
+      "desc": "含枪械、近战、手雷、医疗品和护甲的枪包。",
+      "url": "https://www.curseforge.com/minecraft/customization/tacz-42labs-gunpack",
+      "source_url": "",
+      "license": "",
+      "icon": "/assets/icons/tacz-42labs-gunpack.png",
+      "downloads": 7460
+    },
+    {
+      "name": "Alex Kim's Gunpack",
+      "category": "枪包",
+      "version": "1.20.1",
+      "author": "Alex_kim_AK",
+      "size": "",
+      "tags": [
+        "枪包"
+      ],
+      "desc": "Alex Kim 的枪包（5 万下载）。",
+      "url": "https://www.curseforge.com/minecraft/customization/alex-kims-gunpack-tacz-gun-pack",
+      "source_url": "",
+      "license": "",
+      "icon": "/assets/icons/alex-kims-gunpack-tacz-gun-pack.png",
+      "downloads": 50435
+    },
+    {
+      "name": "ARIPS Content Expansion Pack（A.R.I.P）",
+      "category": "枪包",
+      "version": "1.18.2/1.19.2",
+      "author": "AstralRsyLin",
+      "size": "",
+      "tags": [
+        "枪包",
+        "配件"
+      ],
+      "desc": "ARIPS 内容扩展包（34.9 万下载）。",
+      "url": "https://www.curseforge.com/minecraft/customization/tacz-arips-pack-by-astrallin",
+      "source_url": "",
+      "license": "",
+      "icon": "/assets/icons/tacz-arips-pack-by-astrallin.png",
+      "downloads": 349097
+    },
+    {
+      "name": "Weapons and Tactics（WaT）",
+      "category": "枪包",
+      "version": "1.18.2/1.19.2",
+      "author": "ScoredCupid",
+      "size": "",
+      "tags": [
+        "枪包"
+      ],
+      "desc": "战术风格枪包，支持 1.20.1 / 1.21.1。",
+      "url": "https://www.curseforge.com/minecraft/customization/tacz-weapons-and-tactics",
+      "source_url": "",
+      "license": "",
+      "icon": "/assets/icons/tacz-weapons-and-tactics.png",
+      "downloads": 45432
+    },
+    {
+      "name": "Halo Gun Pack（光环）",
+      "category": "枪包",
+      "version": "1.20.1",
+      "author": "TFJHBYYFV",
+      "size": "",
+      "tags": [
+        "枪包",
+        "光环"
+      ],
+      "desc": "光环主题枪包。",
+      "url": "https://www.curseforge.com/minecraft/customization/tacz-halo-gun-pack",
+      "source_url": "",
+      "license": "",
+      "icon": "/assets/icons/tacz-halo-gun-pack.png",
+      "downloads": 32422
+    },
+    {
+      "name": "Halo Weapon Pack（光环）",
+      "category": "枪包",
+      "version": "1.20.1",
+      "author": "RPA60",
+      "size": "",
+      "tags": [
+        "枪包",
+        "光环"
+      ],
+      "desc": "另一款光环武器包。",
+      "url": "https://www.curseforge.com/minecraft/customization/tacz-halo-weapon-pack-for-tacz",
+      "source_url": "",
+      "license": "",
+      "icon": "/assets/icons/tacz-halo-weapon-pack-for-tacz.png",
+      "downloads": 38243
+    },
+    {
+      "name": "Enlisted Gunpack（二战）",
+      "category": "枪包",
+      "version": "1.18.2/1.19.2",
+      "author": "tonier",
+      "size": "",
+      "tags": [
+        "枪包",
+        "二战"
+      ],
+      "desc": "二战主题枪包（Enlisted 风格），需 Endless Ammo。",
+      "url": "https://www.curseforge.com/minecraft/customization/tacz-enlisted-gunpack",
+      "source_url": "",
+      "license": "",
+      "icon": "/assets/icons/tacz-enlisted-gunpack.png",
+      "downloads": 44632
+    },
+    {
+      "name": "World War 2 gunpack（二战）",
+      "category": "枪包",
+      "version": "1.18.2/1.19.2",
+      "author": "qtgs",
+      "size": "",
+      "tags": [
+        "枪包",
+        "二战"
+      ],
+      "desc": "二战枪包。",
+      "url": "https://www.curseforge.com/minecraft/customization/tacz-world-war-2-gunpack",
+      "source_url": "",
+      "license": "",
+      "icon": "/assets/icons/tacz-world-war-2-gunpack.png",
+      "downloads": 61391
+    },
+    {
+      "name": "Lavender WWI: Beneath the Wire（一战）",
+      "category": "枪包",
+      "version": "1.19/1.20",
+      "author": "_Mediterranee_",
+      "size": "",
+      "tags": [
+        "枪包",
+        "一战"
+      ],
+      "desc": "一战主题枪包。",
+      "url": "https://www.curseforge.com/minecraft/customization/tacz-lavender-wwi",
+      "source_url": "",
+      "license": "",
+      "icon": "/assets/icons/tacz-lavender-wwi.png",
+      "downloads": 29424
+    },
+    {
+      "name": "TACZ: Project Pneuma（手感重制）",
+      "category": "附属",
+      "version": "1.20.1",
+      "author": "DokutahSky, Locknar",
+      "size": "",
+      "tags": [
+        "手感",
+        "弹道"
+      ],
+      "desc": "手感重制：自由枪轴、真实弹道与无极变倍（滚轮在镜内缩放）。",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/tacz-project-pneuma",
+      "source_url": "",
+      "license": "",
+      "icon": "/assets/icons/tacz-project-pneuma.png",
+      "downloads": 43237
+    },
+    {
+      "name": "Tacz-Animation-Additions（动画扩展）",
+      "category": "附属",
+      "version": "1.20.1/1.21.1",
+      "author": "Locknar",
+      "size": "",
+      "tags": [
+        "动画"
+      ],
+      "desc": "TaCZ 动作扩展：长按 R 查弹、持枪移动、匍匐、踢门、镜枪观察等动画。",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/locknar-door-kick",
+      "source_url": "",
+      "license": "",
+      "icon": "/assets/icons/locknar-door-kick.png",
+      "downloads": 234724
+    },
+    {
+      "name": "独特武装（Rhodes_koei · B站热门）",
+      "category": "枪包",
+      "version": "",
+      "author": "Rhodes_koei",
+      "size": "",
+      "tags": [
+        "B站",
+        "付费",
+        "爱发电"
+      ],
+      "desc": "B 站 UP 主 Rhodes_koei 的枪包（B 站 19 万播放，合集 460 万播放）：链锯剑、热能武士刀、爆弹枪等；爱发电 20 元付费，需 TaCZ 1.1.7+。",
+      "url": "https://afdian.com/item/d905e7f02e4611f0b7ca52540025c377",
+      "source_url": "https://space.bilibili.com/407541278",
       "license": "",
       "icon": "",
       "downloads": null
     },
     {
-      "name": "冲锋陷阵 · Charge Into Battle（网易）",
+      "name": "TaCZ 默认枪包（TAC Zero Default Pack）",
       "category": "枪包",
       "version": "",
-      "author": "红石公司",
+      "author": "TaCZ 团队（起重基喵）",
       "size": "",
       "tags": [
-        "网易",
-        "模组码 5066162"
+        "官方",
+        "默认",
+        "网易「重工铸造」原作"
       ],
-      "desc": "红石公司「冲锋陷阵」（原作 LESHuan_20乐栓），4505 人评分 4.6，获取 10W+。游戏内搜模组码 5066162。",
-      "url": "",
-      "source_url": "",
-      "license": "",
-      "icon": "",
-      "downloads": null
-    },
-    {
-      "name": "麦块夫行动 · EFT 战术（网易）",
-      "category": "枪包",
-      "version": "",
-      "author": "红石公司",
-      "size": "",
-      "tags": [
-        "网易",
-        "模组码 5592323",
-        "EFT"
-      ],
-      "desc": "红石军械·麦块夫行动：战术道具、空中炮艇，获取 5W+。游戏内搜模组码 5592323。",
-      "url": "",
+      "desc": "TaCZ 本体自带的官方枪包（54 把枪）；网易版「重工铸造·TACZ 官包」的原作即 TaCZ 官方团队（B 站 @起重基喵）。安装 TaCZ 本体即可获得。",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/timeless-and-classics-zero",
       "source_url": "",
       "license": "",
       "icon": "",

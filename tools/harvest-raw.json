@@ -13245,6 +13245,878 @@
     "community": [],
     "other": []
    }
+  },
+  {
+   "source": "curseforge",
+   "id": 1075478,
+   "slug": "tacz-charge-into-battle-reboot-pack",
+   "title": "[TaCZ] Charge into battle:Reboot Pack",
+   "summary": "Old guns are dead, new guns take the stage. A reboot means making every weapon good enough for the next fight.",
+   "type": "other",
+   "downloads": 308394,
+   "updated": "2026-12-01T13:51:15.56Z",
+   "license": null,
+   "icon_url": "https://media.forgecdn.net/avatars/thumbnails/2255/20/256/256/639315883736543537.png",
+   "author": "LESHUAN_20",
+   "page_url": "https://www.curseforge.com/minecraft/customization/tacz-charge-into-battle-reboot-pack",
+   "download_url": "https://www.curseforge.com/minecraft/customization/tacz-charge-into-battle-reboot-pack",
+   "source_url": null,
+   "issues_url": null,
+   "wiki_url": null,
+   "categories": [
+    "Configuration"
+   ],
+   "queries": [
+    "slug-lookup"
+   ],
+   "body": "",
+   "game_versions": [
+    "1.18.2",
+    "1.19.2",
+    "1.20.1"
+   ],
+   "links": {
+    "source": [],
+    "art": [],
+    "download": [],
+    "community": [],
+    "other": []
+   }
+  },
+  {
+   "source": "curseforge",
+   "id": 1528455,
+   "slug": "tacz-tacz-from-tarkov-gunpack",
+   "title": "[TaCZ] Tacz from Tarkov gunpack",
+   "summary": "Emulate the weapon animation style of Escape from Tarkov and add weapons that do not appear in the game.",
+   "type": "other",
+   "downloads": 72212,
+   "updated": "2026-11-25T16:10:29.213Z",
+   "license": null,
+   "icon_url": "https://media.forgecdn.net/avatars/thumbnails/1781/867/256/256/639130468340263370.png",
+   "author": "DianDaoFish",
+   "page_url": "https://www.curseforge.com/minecraft/customization/tacz-tacz-from-tarkov-gunpack",
+   "download_url": "https://www.curseforge.com/minecraft/customization/tacz-tacz-from-tarkov-gunpack",
+   "source_url": null,
+   "issues_url": null,
+   "wiki_url": null,
+   "categories": [
+    "Configuration"
+   ],
+   "queries": [
+    "slug-lookup"
+   ],
+   "body": "",
+   "game_versions": [
+    "1.20.1"
+   ],
+   "links": {
+    "source": [],
+    "art": [],
+    "download": [],
+    "community": [],
+    "other": []
+   }
+  },
+  {
+   "source": "curseforge",
+   "id": 1287059,
+   "slug": "tacz-ms-mobius-gunpack",
+   "title": "[TaCZ]MS-Mobius gunpack",
+   "summary": "This is a gunpack for \"Timeless and Classic Guns: Zero\" , Provide modern weapons with a near-future style.",
+   "type": "other",
+   "downloads": 145358,
+   "updated": "2026-06-22T04:02:07.013Z",
+   "license": null,
+   "icon_url": "https://media.forgecdn.net/avatars/thumbnails/1315/951/256/256/638855611867221436.png",
+   "author": "sf2403",
+   "page_url": "https://www.curseforge.com/minecraft/customization/tacz-ms-mobius-gunpack",
+   "download_url": "https://www.curseforge.com/minecraft/customization/tacz-ms-mobius-gunpack",
+   "source_url": null,
+   "issues_url": null,
+   "wiki_url": null,
+   "categories": [
+    "Configuration"
+   ],
+   "queries": [
+    "slug-lookup"
+   ],
+   "body": "",
+   "game_versions": [
+    "1.18.2",
+    "1.19.2",
+    "1.20.1"
+   ],
+   "links": {
+    "source": [],
+    "art": [],
+    "download": [],
+    "community": [],
+    "other": []
+   }
+  },
+  {
+   "source": "curseforge",
+   "id": 1092101,
+   "slug": "tacz-create-armorer-koei",
+   "title": "[TaCZ]Create Armorer",
+   "summary": "A gun pack for mod \"Timeless and Classic Guns: Zero\" which based on mod [Create]",
+   "type": "other",
+   "downloads": 212639,
+   "updated": "2026-11-30T14:09:58.537Z",
+   "license": null,
+   "icon_url": "https://media.forgecdn.net/avatars/thumbnails/1069/166/256/256/638603960663183850.png",
+   "author": "Koei",
+   "page_url": "https://www.curseforge.com/minecraft/customization/tacz-create-armorer-koei",
+   "download_url": "https://www.curseforge.com/minecraft/customization/tacz-create-armorer-koei",
+   "source_url": null,
+   "issues_url": null,
+   "wiki_url": null,
+   "categories": [
+    "Configuration"
+   ],
+   "queries": [
+    "slug-lookup"
+   ],
+   "body": "",
+   "game_versions": [
+    "1.18.2",
+    "1.19.2",
+    "1.19.3",
+    "1.20.1"
+   ],
+   "links": {
+    "source": [],
+    "art": [],
+    "download": [],
+    "community": [],
+    "other": []
+   }
+  },
+  {
+   "source": "curseforge",
+   "id": 1627863,
+   "slug": "tacz-42labs-gunpack",
+   "title": "[TaCZ & LR]42Labs gunpack",
+   "summary": "A TACZ gun pack containing firearms, melee weapons, grenades, medical supplies and armors",
+   "type": "other",
+   "downloads": 7460,
+   "updated": "2026-12-01T09:24:54.817Z",
+   "license": null,
+   "icon_url": "https://media.forgecdn.net/avatars/thumbnails/1946/740/256/256/639207679471578840.png",
+   "author": "YuukiREN",
+   "page_url": "https://www.curseforge.com/minecraft/customization/tacz-42labs-gunpack",
+   "download_url": "https://www.curseforge.com/minecraft/customization/tacz-42labs-gunpack",
+   "source_url": null,
+   "issues_url": "",
+   "wiki_url": "",
+   "categories": [
+    "Recipes"
+   ],
+   "queries": [
+    "slug-lookup"
+   ],
+   "body": "",
+   "game_versions": [
+    "1.20.1"
+   ],
+   "links": {
+    "source": [],
+    "art": [],
+    "download": [],
+    "community": [],
+    "other": []
+   }
+  },
+  {
+   "source": "curseforge",
+   "id": 1061140,
+   "slug": "suffuse-gunsmoke",
+   "title": "[TaCZ]Suffuse GunSmoke",
+   "summary": "Expanding your arsenal by introducing a series of classic guns from all over the world and even some less-known weapons to provide a richer gaming experience.",
+   "type": "other",
+   "downloads": 603464,
+   "updated": "2026-06-03T07:42:01.48Z",
+   "license": null,
+   "icon_url": "https://media.forgecdn.net/avatars/thumbnails/1037/327/256/256/638562153524453976.png",
+   "author": "m200_y",
+   "page_url": "https://www.curseforge.com/minecraft/customization/suffuse-gunsmoke",
+   "download_url": "https://www.curseforge.com/minecraft/customization/suffuse-gunsmoke",
+   "source_url": null,
+   "issues_url": null,
+   "wiki_url": null,
+   "categories": [
+    "Configuration"
+   ],
+   "queries": [
+    "slug-lookup"
+   ],
+   "body": "",
+   "game_versions": [
+    "1.18.2",
+    "1.19.2",
+    "1.20.1"
+   ],
+   "links": {
+    "source": [],
+    "art": [],
+    "download": [],
+    "community": [],
+    "other": []
+   }
+  },
+  {
+   "source": "curseforge",
+   "id": 1031253,
+   "slug": "tacz-the-division-gunpack",
+   "title": "[TACZ]The Division gunpack",
+   "summary": "This is a gunpack for \"Timeless and Classic Guns: Zero\" , The guns are from Ubisoft's game The Division, and the author is working on updating the gunpack.",
+   "type": "other",
+   "downloads": 276021,
+   "updated": "2026-10-26T06:05:01.133Z",
+   "license": null,
+   "icon_url": "https://media.forgecdn.net/avatars/thumbnails/1010/781/256/256/638534612256460714.png",
+   "author": "youde79",
+   "page_url": "https://www.curseforge.com/minecraft/customization/tacz-the-division-gunpack",
+   "download_url": "https://www.curseforge.com/minecraft/customization/tacz-the-division-gunpack",
+   "source_url": null,
+   "issues_url": null,
+   "wiki_url": "",
+   "categories": [
+    "Configuration"
+   ],
+   "queries": [
+    "slug-lookup"
+   ],
+   "body": "",
+   "game_versions": [
+    "1.18.2",
+    "1.19.1",
+    "1.19.2",
+    "1.20.1"
+   ],
+   "links": {
+    "source": [],
+    "art": [],
+    "download": [],
+    "community": [],
+    "other": []
+   }
+  },
+  {
+   "source": "curseforge",
+   "id": 1645311,
+   "slug": "tacz-project-pneuma",
+   "title": "TACZ:Project Pneuma",
+   "summary": "The focus is on improving the weapon feel of TACZ and imitating SCP:5K.",
+   "type": "mod",
+   "downloads": 43237,
+   "updated": "2026-12-19T15:56:52.9Z",
+   "license": null,
+   "icon_url": "https://media.forgecdn.net/avatars/thumbnails/1973/68/256/256/639218594336315156.png",
+   "author": "DokutahSky, Locknar",
+   "page_url": "https://www.curseforge.com/minecraft/mc-mods/tacz-project-pneuma",
+   "download_url": "https://www.curseforge.com/minecraft/mc-mods/tacz-project-pneuma",
+   "source_url": null,
+   "issues_url": null,
+   "wiki_url": null,
+   "categories": [
+    "Addons",
+    "Armor, Tools, and Weapons"
+   ],
+   "queries": [
+    "slug-lookup"
+   ],
+   "body": "",
+   "game_versions": [
+    "1.20.1"
+   ],
+   "links": {
+    "source": [],
+    "art": [],
+    "download": [],
+    "community": [],
+    "other": []
+   }
+  },
+  {
+   "source": "curseforge",
+   "id": 1647566,
+   "slug": "locknar-door-kick",
+   "title": "Tacz-Animation-Additions",
+   "summary": "Tacz Animation Additions is a TaCZ animation expansion.",
+   "type": "mod",
+   "downloads": 234724,
+   "updated": "2026-12-06T07:50:49.493Z",
+   "license": null,
+   "icon_url": "https://media.forgecdn.net/avatars/thumbnails/1976/408/256/256/639219942089498996.png",
+   "author": "Locknar",
+   "page_url": "https://www.curseforge.com/minecraft/mc-mods/locknar-door-kick",
+   "download_url": "https://www.curseforge.com/minecraft/mc-mods/locknar-door-kick",
+   "source_url": null,
+   "issues_url": null,
+   "wiki_url": null,
+   "categories": [
+    "Miscellaneous"
+   ],
+   "queries": [
+    "slug-lookup"
+   ],
+   "body": "",
+   "game_versions": [
+    "1.20.1",
+    "1.21.1"
+   ],
+   "links": {
+    "source": [],
+    "art": [],
+    "download": [],
+    "community": [],
+    "other": []
+   }
+  },
+  {
+   "source": "curseforge",
+   "id": 1180757,
+   "slug": "tacz-perseus-gun-pack",
+   "title": "[TACZ] Perseus Gun Pack",
+   "summary": "a gun pack for tacz",
+   "type": "other",
+   "downloads": 483682,
+   "updated": "2025-12-19T07:17:02.65Z",
+   "license": null,
+   "icon_url": "https://media.forgecdn.net/avatars/thumbnails/1569/119/256/256/639017234071694848.jpg",
+   "author": "aaanjuinami",
+   "page_url": "https://www.curseforge.com/minecraft/mc-addons/tacz-perseus-gun-pack",
+   "download_url": "https://www.curseforge.com/minecraft/mc-addons/tacz-perseus-gun-pack",
+   "source_url": null,
+   "issues_url": null,
+   "wiki_url": null,
+   "categories": [
+    "Resource Packs"
+   ],
+   "queries": [
+    "slug-lookup"
+   ],
+   "body": "",
+   "game_versions": [
+    "1.20.1"
+   ],
+   "links": {
+    "source": [],
+    "art": [],
+    "download": [],
+    "community": [],
+    "other": []
+   }
+  },
+  {
+   "source": "curseforge",
+   "id": 1312068,
+   "slug": "tacz-weapons-and-tactics",
+   "title": "[TaCZ] Weapons and Tactics",
+   "summary": "Tactical firearms inspired by Ready or Not I New Functions from 1.2.0 now Available!",
+   "type": "other",
+   "downloads": 45432,
+   "updated": "2026-12-20T16:00:51.46Z",
+   "license": null,
+   "icon_url": "https://media.forgecdn.net/avatars/thumbnails/1806/277/256/256/639142927512543338.png",
+   "author": "ScoredCupid",
+   "page_url": "https://www.curseforge.com/minecraft/customization/tacz-weapons-and-tactics",
+   "download_url": "https://www.curseforge.com/minecraft/customization/tacz-weapons-and-tactics",
+   "source_url": null,
+   "issues_url": null,
+   "wiki_url": "https://scored-interactive.fandom.com/de/wiki/Scored_Interactive_Wiki",
+   "categories": [
+    "Configuration"
+   ],
+   "queries": [
+    "slug-lookup"
+   ],
+   "body": "",
+   "game_versions": [
+    "1.18.2",
+    "1.19.2",
+    "1.20.1",
+    "1.21.1"
+   ],
+   "links": {
+    "source": [],
+    "art": [],
+    "download": [],
+    "community": [],
+    "other": []
+   }
+  },
+  {
+   "source": "curseforge",
+   "id": 1106650,
+   "slug": "tacz-emx-gunsmith-gunpack",
+   "title": "[TaCZ]CUST-Gunsmith gunpack",
+   "summary": "This is a gunpack for \"Timeless and Classic Guns: Zero\" , It is an affiliated expansion pack of EMX-Arms.",
+   "type": "other",
+   "downloads": 274147,
+   "updated": "2026-10-01T03:56:12.89Z",
+   "license": null,
+   "icon_url": "https://media.forgecdn.net/avatars/thumbnails/1084/61/256/256/638625146035247296.png",
+   "author": "sf2403",
+   "page_url": "https://www.curseforge.com/minecraft/customization/tacz-emx-gunsmith-gunpack",
+   "download_url": "https://www.curseforge.com/minecraft/customization/tacz-emx-gunsmith-gunpack",
+   "source_url": null,
+   "issues_url": null,
+   "wiki_url": null,
+   "categories": [
+    "Configuration"
+   ],
+   "queries": [
+    "slug-lookup"
+   ],
+   "body": "",
+   "game_versions": [
+    "1.18.2",
+    "1.19.2",
+    "1.20.1"
+   ],
+   "links": {
+    "source": [],
+    "art": [],
+    "download": [],
+    "community": [],
+    "other": []
+   }
+  },
+  {
+   "source": "curseforge",
+   "id": 1031166,
+   "slug": "tacz-tti-gunpack-by-koei",
+   "title": "[TaCZ]TTI Gun Pack",
+   "summary": "A gun pack for \"Timeless and Classic Guns: Zero\" which contains some guns from \"Taran Tactical\".",
+   "type": "other",
+   "downloads": 260958,
+   "updated": "2025-08-22T11:49:40.27Z",
+   "license": null,
+   "icon_url": "https://media.forgecdn.net/avatars/thumbnails/1008/783/256/256/638531802081955067.png",
+   "author": "Koei",
+   "page_url": "https://www.curseforge.com/minecraft/customization/tacz-tti-gunpack-by-koei",
+   "download_url": "https://www.curseforge.com/minecraft/customization/tacz-tti-gunpack-by-koei",
+   "source_url": null,
+   "issues_url": null,
+   "wiki_url": null,
+   "categories": [
+    "Configuration"
+   ],
+   "queries": [
+    "slug-lookup"
+   ],
+   "body": "",
+   "game_versions": [
+    "1.18.2",
+    "1.19.2",
+    "1.20.1"
+   ],
+   "links": {
+    "source": [],
+    "art": [],
+    "download": [],
+    "community": [],
+    "other": []
+   }
+  },
+  {
+   "source": "curseforge",
+   "id": 1079856,
+   "slug": "tacz-gunpowder-revolution-great-war-gunpack",
+   "title": "[TacZ]Gunpowder Revolution:Great War gunpack",
+   "summary": "Reviving the forgotten revolutionary creations of the imperialist era.",
+   "type": "other",
+   "downloads": 393051,
+   "updated": "2026-10-06T08:44:10.993Z",
+   "license": null,
+   "icon_url": "https://media.forgecdn.net/avatars/thumbnails/1079/895/256/256/638619163353825113.png",
+   "author": "hamsterbaron",
+   "page_url": "https://www.curseforge.com/minecraft/customization/tacz-gunpowder-revolution-great-war-gunpack",
+   "download_url": "https://www.curseforge.com/minecraft/customization/tacz-gunpowder-revolution-great-war-gunpack",
+   "source_url": null,
+   "issues_url": null,
+   "wiki_url": "",
+   "categories": [
+    "Configuration"
+   ],
+   "queries": [
+    "slug-lookup"
+   ],
+   "body": "",
+   "game_versions": [
+    "1.18",
+    "1.18.1",
+    "1.19",
+    "1.19.1",
+    "1.20",
+    "1.20.1"
+   ],
+   "links": {
+    "source": [],
+    "art": [],
+    "download": [],
+    "community": [],
+    "other": []
+   }
+  },
+  {
+   "source": "curseforge",
+   "id": 1079169,
+   "slug": "tacz-classics-reborn",
+   "title": "[TACZ]classics reborn",
+   "summary": "Timeless and Classics REBORN from Zero",
+   "type": "other",
+   "downloads": 343180,
+   "updated": "2026-11-15T13:53:07.98Z",
+   "license": null,
+   "icon_url": "https://media.forgecdn.net/avatars/thumbnails/1282/417/256/256/638834010812574652.png",
+   "author": "cima_silchin_warfare",
+   "page_url": "https://www.curseforge.com/minecraft/customization/tacz-classics-reborn",
+   "download_url": "https://www.curseforge.com/minecraft/customization/tacz-classics-reborn",
+   "source_url": null,
+   "issues_url": null,
+   "wiki_url": null,
+   "categories": [
+    "Configuration"
+   ],
+   "queries": [
+    "slug-lookup"
+   ],
+   "body": "",
+   "game_versions": [
+    "1.18.2",
+    "1.19.1",
+    "1.19.2",
+    "1.20.1",
+    "1.21.1"
+   ],
+   "links": {
+    "source": [],
+    "art": [],
+    "download": [],
+    "community": [],
+    "other": []
+   }
+  },
+  {
+   "source": "curseforge",
+   "id": 1207524,
+   "slug": "tacz-halo-gun-pack",
+   "title": "[TACZ] Halo Gun Pack",
+   "summary": "It implements the halo gun into minecraft.",
+   "type": "other",
+   "downloads": 32422,
+   "updated": "2026-12-20T12:03:16.437Z",
+   "license": null,
+   "icon_url": "https://media.forgecdn.net/avatars/thumbnails/1193/753/256/256/638769182186133445.jpg",
+   "author": "TFJHBYYFV",
+   "page_url": "https://www.curseforge.com/minecraft/customization/tacz-halo-gun-pack",
+   "download_url": "https://www.curseforge.com/minecraft/customization/tacz-halo-gun-pack",
+   "source_url": null,
+   "issues_url": null,
+   "wiki_url": "",
+   "categories": [
+    "Configuration"
+   ],
+   "queries": [
+    "slug-lookup"
+   ],
+   "body": "",
+   "game_versions": [
+    "1.20.1"
+   ],
+   "links": {
+    "source": [],
+    "art": [],
+    "download": [],
+    "community": [],
+    "other": []
+   }
+  },
+  {
+   "source": "curseforge",
+   "id": 1299295,
+   "slug": "tacz-halo-weapon-pack-for-tacz",
+   "title": "[TACZ]Halo Weapon Pack for TACZ",
+   "summary": " A gunpack for TACZ. Weapons from HALO series.",
+   "type": "other",
+   "downloads": 38243,
+   "updated": "2026-02-23T06:45:17.207Z",
+   "license": null,
+   "icon_url": "https://media.forgecdn.net/avatars/thumbnails/1692/739/256/256/639074253987951637.png",
+   "author": "RPA60",
+   "page_url": "https://www.curseforge.com/minecraft/customization/tacz-halo-weapon-pack-for-tacz",
+   "download_url": "https://www.curseforge.com/minecraft/customization/tacz-halo-weapon-pack-for-tacz",
+   "source_url": null,
+   "issues_url": null,
+   "wiki_url": null,
+   "categories": [
+    "Configuration"
+   ],
+   "queries": [
+    "slug-lookup"
+   ],
+   "body": "",
+   "game_versions": [
+    "1.20.1"
+   ],
+   "links": {
+    "source": [],
+    "art": [],
+    "download": [],
+    "community": [],
+    "other": []
+   }
+  },
+  {
+   "source": "curseforge",
+   "id": 1323461,
+   "slug": "tacz-enlisted-gunpack",
+   "title": "[TaCZ] Enlisted Gunpack WW2",
+   "summary": "Guns from the WW2 game enlisted.",
+   "type": "other",
+   "downloads": 44632,
+   "updated": "2026-02-17T21:12:36.05Z",
+   "license": null,
+   "icon_url": "https://media.forgecdn.net/avatars/thumbnails/1413/643/256/256/638916012341281180.jpg",
+   "author": "tonier",
+   "page_url": "https://www.curseforge.com/minecraft/customization/tacz-enlisted-gunpack",
+   "download_url": "https://www.curseforge.com/minecraft/customization/tacz-enlisted-gunpack",
+   "source_url": null,
+   "issues_url": null,
+   "wiki_url": null,
+   "categories": [
+    "Configuration"
+   ],
+   "queries": [
+    "slug-lookup"
+   ],
+   "body": "",
+   "game_versions": [
+    "1.18.2",
+    "1.19.2",
+    "1.20",
+    "1.20.1",
+    "1.21.1"
+   ],
+   "links": {
+    "source": [],
+    "art": [],
+    "download": [],
+    "community": [],
+    "other": []
+   }
+  },
+  {
+   "source": "curseforge",
+   "id": 1078619,
+   "slug": "tacz-world-war-2-gunpack",
+   "title": "[TACZ] World War 2 gunpack",
+   "summary": "gunpack that added some ww2 guns",
+   "type": "other",
+   "downloads": 61391,
+   "updated": "2025-01-06T06:12:26.59Z",
+   "license": null,
+   "icon_url": "https://media.forgecdn.net/avatars/thumbnails/1054/393/256/256/638585323488325680.png",
+   "author": "qtgs",
+   "page_url": "https://www.curseforge.com/minecraft/customization/tacz-world-war-2-gunpack",
+   "download_url": "https://www.curseforge.com/minecraft/customization/tacz-world-war-2-gunpack",
+   "source_url": null,
+   "issues_url": null,
+   "wiki_url": null,
+   "categories": [
+    "Configuration"
+   ],
+   "queries": [
+    "slug-lookup"
+   ],
+   "body": "",
+   "game_versions": [
+    "1.18.2",
+    "1.19.2",
+    "1.20.1"
+   ],
+   "links": {
+    "source": [],
+    "art": [],
+    "download": [],
+    "community": [],
+    "other": []
+   }
+  },
+  {
+   "source": "curseforge",
+   "id": 1408017,
+   "slug": "tacz-lavender-wwi",
+   "title": "[TACZ Expansion] Lavender-WWI Beneath the Wire",
+   "summary": "Rebuilding the memory of World War I trenches between mud, wire, and obsolete steel.",
+   "type": "other",
+   "downloads": 29424,
+   "updated": "2026-12-07T01:26:27.533Z",
+   "license": null,
+   "icon_url": "https://media.forgecdn.net/avatars/thumbnails/1708/308/256/256/639085516545901654.png",
+   "author": "_Mediterranee_",
+   "page_url": "https://www.curseforge.com/minecraft/customization/tacz-lavender-wwi",
+   "download_url": "https://www.curseforge.com/minecraft/customization/tacz-lavender-wwi",
+   "source_url": null,
+   "issues_url": null,
+   "wiki_url": null,
+   "categories": [
+    "Configuration"
+   ],
+   "queries": [
+    "slug-lookup"
+   ],
+   "body": "",
+   "game_versions": [
+    "1.19",
+    "1.20",
+    "1.20.1",
+    "1.20.2",
+    "1.20.3",
+    "1.20.4",
+    "1.20.5",
+    "1.20.6",
+    "1.21",
+    "1.21.1",
+    "1.21.11"
+   ],
+   "links": {
+    "source": [],
+    "art": [],
+    "download": [],
+    "community": [],
+    "other": []
+   }
+  },
+  {
+   "source": "curseforge",
+   "id": 1187336,
+   "slug": "tacz-cyber-armorer",
+   "title": "[TaCZ]Cyber Armorer",
+   "summary": "A gun pack for mod \"Timeless and Classic Guns: Zero\" which based on \"Cyberpunk 2077\"",
+   "type": "other",
+   "downloads": 302276,
+   "updated": "2025-12-11T11:39:35.253Z",
+   "license": null,
+   "icon_url": "https://media.forgecdn.net/avatars/thumbnails/1164/902/256/256/638734788596237882.png",
+   "author": "Koei",
+   "page_url": "https://www.curseforge.com/minecraft/customization/tacz-cyber-armorer",
+   "download_url": "https://www.curseforge.com/minecraft/customization/tacz-cyber-armorer",
+   "source_url": null,
+   "issues_url": null,
+   "wiki_url": null,
+   "categories": [
+    "Configuration"
+   ],
+   "queries": [
+    "slug-lookup"
+   ],
+   "body": "",
+   "game_versions": [
+    "1.18.2",
+    "1.19.2",
+    "1.20.1"
+   ],
+   "links": {
+    "source": [],
+    "art": [],
+    "download": [],
+    "community": [],
+    "other": []
+   }
+  },
+  {
+   "source": "curseforge",
+   "id": 1196617,
+   "slug": "tacz-call-of-duty-warzone-gunpack",
+   "title": "[TaCZ]Call of Duty Warzone Gunpack",
+   "summary": "Bring Warzone to Minecraft, The Most Comprehensive TaCZ Addon.",
+   "type": "other",
+   "downloads": 300727,
+   "updated": "2026-09-05T04:59:42.817Z",
+   "license": null,
+   "icon_url": "https://media.forgecdn.net/avatars/thumbnails/1694/159/256/256/639075396915482955.png",
+   "author": "TuziBeier",
+   "page_url": "https://www.curseforge.com/minecraft/customization/tacz-call-of-duty-warzone-gunpack",
+   "download_url": "https://www.curseforge.com/minecraft/customization/tacz-call-of-duty-warzone-gunpack",
+   "source_url": null,
+   "issues_url": null,
+   "wiki_url": null,
+   "categories": [
+    "Configuration"
+   ],
+   "queries": [
+    "slug-lookup"
+   ],
+   "body": "",
+   "game_versions": [
+    "1.18.2",
+    "1.19.2",
+    "1.20.1"
+   ]
+  },
+  {
+   "source": "curseforge",
+   "id": 1220585,
+   "slug": "alex-kims-gunpack-tacz-gun-pack",
+   "title": "[TacZ]Alex Kim's Gunpack Gun pack",
+   "summary": "The unique Gun pack That made by Some Korean (안녕하세요)",
+   "type": "other",
+   "downloads": 50435,
+   "updated": "2026-12-22T12:34:21.013Z",
+   "license": null,
+   "icon_url": "https://media.forgecdn.net/avatars/thumbnails/2207/720/256/256/639303161503702465.png",
+   "author": "Alex_kim_AK",
+   "page_url": "https://www.curseforge.com/minecraft/customization/alex-kims-gunpack-tacz-gun-pack",
+   "download_url": "https://www.curseforge.com/minecraft/customization/alex-kims-gunpack-tacz-gun-pack",
+   "source_url": null,
+   "issues_url": null,
+   "wiki_url": null,
+   "categories": [
+    "Configuration"
+   ],
+   "queries": [
+    "slug-lookup"
+   ],
+   "body": "",
+   "game_versions": [
+    "1.20.1"
+   ]
+  },
+  {
+   "source": "curseforge",
+   "id": 1033596,
+   "slug": "tacz-arips-pack-by-astrallin",
+   "title": "[TaCZ] ARIPS Content Expansion Pack",
+   "summary": "AstralLin's Radical Improvement Plan with a Series of products Pack for TaCZ",
+   "type": "other",
+   "downloads": 349097,
+   "updated": "2026-12-07T07:02:44.907Z",
+   "license": null,
+   "icon_url": "https://media.forgecdn.net/avatars/thumbnails/1190/32/256/256/638764873934116808.png",
+   "author": "AstralRsyLin",
+   "page_url": "https://www.curseforge.com/minecraft/customization/tacz-arips-pack-by-astrallin",
+   "download_url": "https://www.curseforge.com/minecraft/customization/tacz-arips-pack-by-astrallin",
+   "source_url": null,
+   "issues_url": null,
+   "wiki_url": null,
+   "categories": [
+    "Configuration"
+   ],
+   "queries": [
+    "slug-lookup"
+   ],
+   "body": "",
+   "game_versions": [
+    "1.18.2",
+    "1.19.2",
+    "1.20.1",
+    "1.21.1"
+   ]
   }
  ],
  "modrinth_queries": [

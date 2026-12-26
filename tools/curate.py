@@ -108,15 +108,69 @@ CUR = [
      "EFT 风格的界面和音效。"),
     ("curseforge", "green-tacz-crosshair", "资源包", "Green TaCZ Crosshair", ["准星"],
      "把 TaCZ 准星改成绿色。"),
+
+    # ---- 热门原包（B站 / CurseForge 热门，含网易三包的原作）----
+    ("curseforge", "tacz-charge-into-battle-reboot-pack", "枪包", "CIBR 冲锋陷阵：重启（网易「冲锋陷阵」原作）", ["枪包", "网易原作", "LESHUAN_20"],
+     "「冲锋陷阵」重制版（Charge into Battle: Reboot），作者 LESHAN_20乐拴（网易版「冲锋陷阵」的原作）；带武器工作台，支持 1.18.2–1.20.1。"),
+    ("curseforge", "tacz-tacz-from-tarkov-gunpack", "枪包", "Tacz from Tarkov（网易「麦块夫行动」原作）", ["枪包", "EFT", "网易原作"],
+     "《逃离塔科夫》武器包（网易「麦块夫行动 / EFT 战术」的原作），作者 DianDaoFish；需 TaCZ:Arcana + Kotlin for Forge，1.20.1。"),
+    ("curseforge", "tacz-ms-mobius-gunpack", "枪包", "MS-莫比乌斯枪械包（MS-Mobius）", ["枪包", "科幻"],
+     "sf2403 的莫比乌斯枪械包：大量未来 / 科幻风格武器与配件。"),
+    ("curseforge", "tacz-perseus-gun-pack", "枪包", "英仙座枪包（Perseus Gun Pack）", ["枪包", "热门"],
+     "英仙座（Perseus）：各种游戏里的名枪合集，B 站人气很高。"),
+    ("curseforge", "suffuse-gunsmoke", "枪包", "Suffuse GunSmoke", ["枪包", "写实"],
+     "Suffuse GunSmoke：写实风大枪包（60 万+ 下载）。"),
+    ("curseforge", "tacz-gunpowder-revolution-great-war-gunpack", "枪包", "Gunpowder Revolution: Great War（一战主题）", ["枪包", "一战"],
+     "一战主题枪包：1850 到一战的武器。"),
+    ("curseforge", "tacz-classics-reborn", "枪包", "Classics Reborn（经典重制）", ["枪包"],
+     "把 TaC 经典枪械重制的枪包（部分功能需 TaCZ:Arcana）。"),
+    ("curseforge", "tacz-the-division-gunpack", "枪包", "The Division gunpack（全境封锁）", ["枪包"],
+     "《全境封锁》主题枪包，作者 youde79。"),
+    ("curseforge", "tacz-call-of-duty-warzone-gunpack", "枪包", "Call of Duty Warzone Gunpack（使命召唤战区）", ["枪包", "COD"],
+     "使命召唤：战区主题枪包（30 万+ 下载），多人合作作品。"),
+    ("curseforge", "tacz-cyber-armorer", "枪包", "Cyber Armorer（赛博军械师）", ["枪包", "赛博朋克"],
+     "《赛博朋克 2077》主题枪包（作者 Koei），含不朽武器变体。"),
+    ("curseforge", "tacz-create-armorer-koei", "枪包", "Create Armorer（机械动力枪包）", ["枪包", "机械动力", "CC 4.0"],
+     "机械动力风格的枪包（作者 Koei，CC 4.0 协议）。"),
+    ("curseforge", "tacz-tti-gunpack-by-koei", "枪包", "TTI Gun Pack（作者 Koei）", ["枪包"],
+     "TTI 枪械包（作者 Koei，26 万下载）。"),
+    ("curseforge", "tacz-emx-gunsmith-gunpack", "枪包", "CUST-Gunsmith gunpack（EMX 系列）", ["枪包", "EMX", "CC BY-NC 3.0"],
+     "EMX / CUST 枪匠系列枪包（sf2403，CC BY-NC 3.0）。"),
+    ("curseforge", "tacz-42labs-gunpack", "枪包", "42Labs gunpack", ["枪包", "LR"],
+     "含枪械、近战、手雷、医疗品和护甲的枪包。"),
+    ("curseforge", "alex-kims-gunpack-tacz-gun-pack", "枪包", "Alex Kim's Gunpack", ["枪包"],
+     "Alex Kim 的枪包（5 万下载）。"),
+    ("curseforge", "tacz-arips-pack-by-astrallin", "枪包", "ARIPS Content Expansion Pack（A.R.I.P）", ["枪包", "配件"],
+     "ARIPS 内容扩展包（34.9 万下载）。"),
+    ("curseforge", "tacz-weapons-and-tactics", "枪包", "Weapons and Tactics（WaT）", ["枪包"],
+     "战术风格枪包，支持 1.20.1 / 1.21.1。"),
+    ("curseforge", "tacz-halo-gun-pack", "枪包", "Halo Gun Pack（光环）", ["枪包", "光环"],
+     "光环主题枪包。"),
+    ("curseforge", "tacz-halo-weapon-pack-for-tacz", "枪包", "Halo Weapon Pack（光环）", ["枪包", "光环"],
+     "另一款光环武器包。"),
+    ("curseforge", "tacz-enlisted-gunpack", "枪包", "Enlisted Gunpack（二战）", ["枪包", "二战"],
+     "二战主题枪包（Enlisted 风格），需 Endless Ammo。"),
+    ("curseforge", "tacz-world-war-2-gunpack", "枪包", "World War 2 gunpack（二战）", ["枪包", "二战"],
+     "二战枪包。"),
+    ("curseforge", "tacz-lavender-wwi", "枪包", "Lavender WWI: Beneath the Wire（一战）", ["枪包", "一战"],
+     "一战主题枪包。"),
+    ("curseforge", "tacz-project-pneuma", "附属", "TACZ: Project Pneuma（手感重制）", ["手感", "弹道"],
+     "手感重制：自由枪轴、真实弹道与无极变倍（滚轮在镜内缩放）。"),
+    ("curseforge", "locknar-door-kick", "附属", "Tacz-Animation-Additions（动画扩展）", ["动画"],
+     "TaCZ 动作扩展：长按 R 查弹、持枪移动、匍匐、踢门、镜枪观察等动画。"),
 ]
 
-NETEASE = [
-    ("重工铸造 · TACZ 官包（网易）", "枪包", ["网易", "模组码 5855664"],
-     "网易我的世界·红石公司「重工铸造」TACZ 官包：获 TaCZ 主创团队授权，2667 人评分 4.6，获取 10W+。游戏内搜模组码 5855664。"),
-    ("冲锋陷阵 · Charge Into Battle（网易）", "枪包", ["网易", "模组码 5066162"],
-     "红石公司「冲锋陷阵」（原作 LESHuan_20乐栓），4505 人评分 4.6，获取 10W+。游戏内搜模组码 5066162。"),
-    ("麦块夫行动 · EFT 战术（网易）", "枪包", ["网易", "模组码 5592323", "EFT"],
-     "红石军械·麦块夫行动：战术道具、空中炮艇，获取 5W+。游戏内搜模组码 5592323。"),
+EXTRA = [
+    {"name": "独特武装（Rhodes_koei · B站热门）", "category": "枪包", "author": "Rhodes_koei",
+     "tags": ["B站", "付费", "爱发电"],
+     "desc": "B 站 UP 主 Rhodes_koei 的枪包（B 站 19 万播放，合集 460 万播放）：链锯剑、热能武士刀、爆弹枪等；爱发电 20 元付费，需 TaCZ 1.1.7+。",
+     "url": "https://afdian.com/item/d905e7f02e4611f0b7ca52540025c377",
+     "source_url": "https://space.bilibili.com/407541278", "license": "", "icon": "", "downloads": None},
+    {"name": "TaCZ 默认枪包（TAC Zero Default Pack）", "category": "枪包", "author": "TaCZ 团队（起重基喵）",
+     "tags": ["官方", "默认", "网易「重工铸造」原作"],
+     "desc": "TaCZ 本体自带的官方枪包（54 把枪）；网易版「重工铸造·TACZ 官包」的原作即 TaCZ 官方团队（B 站 @起重基喵）。安装 TaCZ 本体即可获得。",
+     "url": "https://www.curseforge.com/minecraft/mc-mods/timeless-and-classics-zero",
+     "source_url": "", "license": "", "icon": "", "downloads": None},
 ]
 
 
@@ -175,10 +229,11 @@ def main():
             "source_url": src_url, "license": it.get("license") or "",
             "icon": icon, "downloads": it.get("downloads"),
         })
-    for name, cat, tags, desc in NETEASE:
-        mods.append({"name": name, "category": cat, "version": "", "author": "红石公司",
-                     "size": "", "tags": tags, "desc": desc, "url": "",
-                     "source_url": "", "license": "", "icon": "", "downloads": None})
+    for e in EXTRA:
+        mods.append({"name": e["name"], "category": e["category"], "version": "", "author": e["author"],
+                     "size": "", "tags": e["tags"], "desc": e["desc"], "url": e["url"],
+                     "source_url": e["source_url"], "license": e["license"], "icon": e["icon"],
+                     "downloads": e["downloads"]})
 
     out = {
         "site": {"name": "TaCZ 模组小站", "tagline": "手机兼容层可用的 TaCZ 模组导航",
