@@ -4,37 +4,771 @@
     "tagline": "手机兼容层可用的 TaCZ 模组导航",
     "notice": "个人模组导航 · 不托管文件 · 访问日志用于爬虫观测测试"
   },
-  "categories": ["核心", "枪包", "配件", "弹药", "资源包", "依赖库", "其他"],
+  "categories": [
+    "整合包",
+    "核心",
+    "枪包",
+    "附属",
+    "资源包"
+  ],
   "mods": [
     {
-      "name": "TaCZ（Timeless and Classics Zero）",
+      "name": "[TaCZ] Timeless and Classics Zero（本体）",
       "category": "核心",
-      "version": "",
-      "author": "",
+      "version": "1.18.2/1.19",
+      "author": "TartaricAcid, MaydayMemory, F1zeiL",
       "size": "",
-      "tags": ["枪械", "核心", "示例"],
-      "desc": "枪械模组本体，其他枪包的前置核心。示例条目：下载链接待补。",
-      "url": ""
+      "tags": [
+        "枪械",
+        "核心",
+        "GPL-3.0"
+      ],
+      "desc": "TaCZ 枪械模组本体：数据驱动的现代枪械系统，枪包 / 配件 / 动画均可扩展，1.20.1 Forge 主力版本，GPL-3.0 开源。",
+      "url": "https://modrinth.com/mod/timeless-and-classics-zero",
+      "source_url": "https://github.com/MCModderAnchor/TACZ",
+      "license": "GPL-3.0-only",
+      "icon": "/assets/icons/timeless-and-classics-zero.png",
+      "downloads": 34067757
     },
     {
-      "name": "示例枪包",
+      "name": "TaCZ: Refabricated（Fabric 移植）",
+      "category": "核心",
+      "version": "1.20/1.20.1",
+      "author": "Sh1roCu",
+      "size": "",
+      "tags": [
+        "枪械",
+        "Fabric",
+        "GPL-3.0"
+      ],
+      "desc": "社区 Fabric 移植版，让 Fabric 端也能用 TaCZ（1.20.1）。",
+      "url": "https://modrinth.com/mod/tacz-refabricated",
+      "source_url": "https://github.com/Sh1roCu/TACZ-Refabricated",
+      "license": "GPL-3.0-only",
+      "icon": "/assets/icons/tacz-refabricated.png",
+      "downloads": 946985
+    },
+    {
+      "name": "TaCZ 1.21.1 NeoForge 移植（非官方）",
+      "category": "核心",
+      "version": "1.21.1",
+      "author": "MUKSC",
+      "size": "",
+      "tags": [
+        "枪械",
+        "NeoForge",
+        "GPL-3.0"
+      ],
+      "desc": "社区 1.21.1 NeoForge 移植版（非官方），尝鲜 1.21 可用。",
+      "url": "https://modrinth.com/mod/tacz-1.21.1",
+      "source_url": "https://github.com/MUKSC/TACZ-1.21.1",
+      "license": "GPL-3.0-only",
+      "icon": "/assets/icons/tacz-1-21-1.png",
+      "downloads": 1179472
+    },
+    {
+      "name": "Timeless and Classics Zero Unofficial Modpack [UPDATE SOON!]",
+      "category": "整合包",
+      "version": "1.20.1",
+      "author": "dschon11",
+      "size": "",
+      "tags": [
+        "1.20.1",
+        "优化"
+      ],
+      "desc": "下载量最高的 TaCZ 非官方整合包：TaCZ + 优化模组，开箱即玩。",
+      "url": "https://modrinth.com/modpack/timeless-and-classics-zero-unofficial-modpack",
+      "source_url": "",
+      "license": "LicenseRef-All-Rights-Reserved",
+      "icon": "/assets/icons/timeless-and-classics-zero-unofficial-modpack.png",
+      "downloads": 176029
+    },
+    {
+      "name": "Mine Strike | CS 2",
+      "category": "整合包",
+      "version": "1.20.1",
+      "author": "Pomidorhs",
+      "size": "",
+      "tags": [
+        "1.20.1",
+        "CS2",
+        "AGPL-3.0"
+      ],
+      "desc": "CS2 风格枪战整合包（Mine Strike | CS 2），含 TaCZ，1.20.1。",
+      "url": "https://modrinth.com/modpack/mine-strike",
+      "source_url": "",
+      "license": "AGPL-3.0-or-later",
+      "icon": "/assets/icons/mine-strike.png",
+      "downloads": 91581
+    },
+    {
+      "name": "OptimizedTacZ",
+      "category": "整合包",
+      "version": "1.20.1",
+      "author": "math2653",
+      "size": "",
+      "tags": [
+        "1.20.1",
+        "优化",
+        "Apache-2.0"
+      ],
+      "desc": "TaCZ 优化整合包：精简、流畅，Apache-2.0。",
+      "url": "https://modrinth.com/modpack/optimizedtacz",
+      "source_url": "",
+      "license": "Apache-2.0",
+      "icon": "/assets/icons/optimizedtacz.png",
+      "downloads": 17662
+    },
+    {
+      "name": "Create Tacz",
+      "category": "整合包",
+      "version": "1.20.1",
+      "author": "TACZ",
+      "size": "",
+      "tags": [
+        "1.20.1",
+        "机械动力"
+      ],
+      "desc": "Create Tacz：机械动力 + TaCZ 的联动整合包。",
+      "url": "https://modrinth.com/modpack/create-tacz-space",
+      "source_url": "",
+      "license": "LicenseRef-All-Rights-Reserved",
+      "icon": "/assets/icons/create-tacz-space.png",
+      "downloads": 17174
+    },
+    {
+      "name": "Industrial Odyssey",
+      "category": "整合包",
+      "version": "1.20.1/1.21.1",
+      "author": "CrimsonZeDev",
+      "size": "",
+      "tags": [
+        "1.20.1",
+        "1.21.1",
+        "工业"
+      ],
+      "desc": "Industrial Odyssey：工业 + 枪械向整合包，支持 1.20.1 / 1.21.1。",
+      "url": "https://modrinth.com/modpack/industrial-odyssey",
+      "source_url": "",
+      "license": "LicenseRef-All-Rights-Reserved",
+      "icon": "/assets/icons/industrial-odyssey.png",
+      "downloads": 13686
+    },
+    {
+      "name": "TaCZ PvP Arsenal",
+      "category": "整合包",
+      "version": "1.19.2/1.20.1",
+      "author": "LINCRAFT_",
+      "size": "",
+      "tags": [
+        "PVP",
+        "MIT"
+      ],
+      "desc": "TaCZ PvP Arsenal：面向 PVP 的枪械整合包（MIT，1.19.2 / 1.20.1）。",
+      "url": "https://modrinth.com/modpack/tacz-pvp-arsenal",
+      "source_url": "",
+      "license": "MIT",
+      "icon": "/assets/icons/tacz-pvp-arsenal.png",
+      "downloads": 5386
+    },
+    {
+      "name": "TaCZ Warfare pack",
+      "category": "整合包",
+      "version": "1.20.1",
+      "author": "Cornelltheodore",
+      "size": "",
+      "tags": [
+        "战争",
+        "CC0"
+      ],
+      "desc": "TaCZ Warfare pack：轻量战争主题整合包（CC0）。",
+      "url": "https://modrinth.com/modpack/tacz-warfare-pack",
+      "source_url": "",
+      "license": "CC0-1.0",
+      "icon": "/assets/icons/tacz-warfare-pack.png",
+      "downloads": 4529
+    },
+    {
+      "name": "[TaCZ] Unofficial Enhancement Modpack",
+      "category": "整合包",
+      "version": "1.20.1",
+      "author": "Simeonek25",
+      "size": "",
+      "tags": [
+        "1.20.1",
+        "MIT"
+      ],
+      "desc": "TaCZ 非官方增强整合包（MIT），给原版 TaCZ 补足体验。",
+      "url": "https://modrinth.com/modpack/tacz-unofficial-enhancement-modpack",
+      "source_url": "",
+      "license": "MIT",
+      "icon": "/assets/icons/tacz-unofficial-enhancement-modpack.png",
+      "downloads": 1332
+    },
+    {
+      "name": "[TaCZ] Timeless and Classics Zero Guns + addons and other mods",
+      "category": "整合包",
+      "version": "1.20.1",
+      "author": "jhunter64582712",
+      "size": "",
+      "tags": [
+        "1.20.1",
+        "热门"
+      ],
+      "desc": "CurseForge 下载量最高的 TaCZ 整合包（66 万+）：TaCZ + 附属 + 其他常用模组。",
+      "url": "https://www.curseforge.com/minecraft/modpacks/tacz-timeless-and-classics-zero-guns-addons-and",
+      "source_url": "",
+      "license": "",
+      "icon": "/assets/icons/tacz-timeless-and-classics-zero-guns-addons-and.png",
+      "downloads": 662477
+    },
+    {
+      "name": "TACZ Expanded V14",
+      "category": "整合包",
+      "version": "1.20.1",
+      "author": "Fostrof08",
+      "size": "",
+      "tags": [
+        "1.20.1"
+      ],
+      "desc": "TACZ Expanded V14：集成多种 TaCZ 枪包与优化模组。",
+      "url": "https://www.curseforge.com/minecraft/modpacks/tacz-expanded",
+      "source_url": "",
+      "license": "",
+      "icon": "/assets/icons/tacz-expanded.png",
+      "downloads": 396603
+    },
+    {
+      "name": "The Last War - TaCZ Guns And Adventure",
+      "category": "整合包",
+      "version": "",
+      "author": "Lupin, TeamLUP",
+      "size": "",
+      "tags": [
+        "1.20.1",
+        "生存"
+      ],
+      "desc": "生存 + 枪械 + 现代内容的战争向整合包。",
+      "url": "https://www.curseforge.com/minecraft/modpacks/guns-and-adventure",
+      "source_url": "",
+      "license": "",
+      "icon": "/assets/icons/guns-and-adventure.png",
+      "downloads": 303680
+    },
+    {
+      "name": "TACZ LIBRARY",
+      "category": "整合包",
+      "version": "",
+      "author": "Bloody_buckets",
+      "size": "",
+      "tags": [
+        "枪包合集"
+      ],
+      "desc": "TACZ LIBRARY：把大量枪包整理好、方便直接使用的整合包。",
+      "url": "https://www.curseforge.com/minecraft/modpacks/tacz-library",
+      "source_url": "",
+      "license": "",
+      "icon": "/assets/icons/tacz-library.png",
+      "downloads": 91306
+    },
+    {
+      "name": "Guns and Poses (GAP)",
+      "category": "整合包",
+      "version": "",
+      "author": "GamerPotion",
+      "size": "",
+      "tags": [
+        "RPG",
+        "任务"
+      ],
+      "desc": "TaCZ 枪械 + RPG 元素（任务、科技）的整合包。",
+      "url": "https://www.curseforge.com/minecraft/modpacks/guns-and-poses",
+      "source_url": "",
+      "license": "",
+      "icon": "/assets/icons/guns-and-poses.png",
+      "downloads": 138555
+    },
+    {
+      "name": "[TACZ] Enchanted Arsenal",
+      "category": "枪包",
+      "version": "1.20.1",
+      "author": "maxinablender",
+      "size": "",
+      "tags": [
+        "枪包"
+      ],
+      "desc": "热门枪包「附魔军械库」，大量奇幻风格枪械。",
+      "url": "https://modrinth.com/mod/enchanted-arsenal",
+      "source_url": "",
+      "license": "LicenseRef-All-Rights-Reserved",
+      "icon": "/assets/icons/enchanted-arsenal.png",
+      "downloads": 7809074
+    },
+    {
+      "name": "TaCZ addon",
+      "category": "附属",
+      "version": "1.20/1.20.1",
+      "author": "MerrySnow",
+      "size": "",
+      "tags": [
+        "配件",
+        "GPL-3.0"
+      ],
+      "desc": "增强配件与改枪体验的扩展模组（GPL-3.0）。",
+      "url": "https://modrinth.com/mod/taczaddon",
+      "source_url": "https://github.com/Mafuyu404/TACZ-addon",
+      "license": "GPL-3.0-only",
+      "icon": "/assets/icons/taczaddon.png",
+      "downloads": 7274974
+    },
+    {
+      "name": "TaCZ: TES Compat",
+      "category": "附属",
+      "version": "1.20.1",
+      "author": "machinacanis",
+      "size": "",
+      "tags": [
+        "兼容",
+        "GPL-3.0"
+      ],
+      "desc": "TaCZ 与 Timeless and Classics 系列的兼容补丁。",
+      "url": "https://modrinth.com/mod/tacz-tes-compat",
+      "source_url": "https://github.com/machinacanis/TaCZ-TESCompat",
+      "license": "GPL-3.0-or-later",
+      "icon": "/assets/icons/tacz-tes-compat.png",
+      "downloads": 4974698
+    },
+    {
+      "name": "[TACZ] LesRaisins Append Pack",
+      "category": "枪包",
+      "version": "1.16.5/1.20.1",
+      "author": "xjqsh",
+      "size": "",
+      "tags": [
+        "枪包"
+      ],
+      "desc": "乐葡萄（LesRaisins）附加枪包。",
+      "url": "https://modrinth.com/mod/lesraisins-weapon",
+      "source_url": "https://github.com/LesRaisins-Studios/TaC-Test-addon",
+      "license": "LicenseRef-All-Rights-Reserved",
+      "icon": "/assets/icons/lesraisins-weapon.png",
+      "downloads": 4664615
+    },
+    {
+      "name": "LesRaisins Tactical Equipements",
+      "category": "附属",
+      "version": "1.20.1/1.21.1",
+      "author": "xjqsh",
+      "size": "",
+      "tags": [
+        "战术装备",
+        "GPL-3.0"
+      ],
+      "desc": "战术装备 / 投掷物 / 消耗品扩展（GPL-3.0）。",
+      "url": "https://modrinth.com/mod/lr-tactical",
+      "source_url": "https://github.com/LesRaisins-Studios/LesRaisins-Tactical-Equipements",
+      "license": "GPL-3.0-only",
+      "icon": "/assets/icons/lr-tactical.png",
+      "downloads": 4292195
+    },
+    {
+      "name": "[TACZ] Gucci & Vuitton Attachments",
+      "category": "枪包",
+      "version": "1.20.1",
+      "author": "xjqsh",
+      "size": "",
+      "tags": [
+        "配件"
+      ],
+      "desc": "Gucci & Vuitton 配件包：潮流外观的枪械配件。",
+      "url": "https://modrinth.com/mod/tacz-gucci-vuitton-attachments",
+      "source_url": "https://github.com/LesRaisins-Studios/Gucci-Vuitton-Attachments",
+      "license": "LicenseRef-All-Rights-Reserved",
+      "icon": "/assets/icons/tacz-gucci-vuitton-attachments.png",
+      "downloads": 2145916
+    },
+    {
+      "name": "TaCZ Tweaks",
+      "category": "附属",
+      "version": "1.20/1.20.1",
+      "author": "MUKSC",
+      "size": "",
+      "tags": [
+        "优化",
+        "GPL-3.0"
+      ],
+      "desc": "一堆体验优化与可配置 tweak（GPL-3.0）。",
+      "url": "https://modrinth.com/mod/tacz-tweaks",
+      "source_url": "https://github.com/MUKSC/TaCZTweaks",
+      "license": "GPL-3.0-only",
+      "icon": "/assets/icons/tacz-tweaks.png",
+      "downloads": 1499428
+    },
+    {
+      "name": "TaCZ x Guns Lights Addon",
+      "category": "附属",
+      "version": "1.20.1/1.20.2",
+      "author": "starlight.lnk",
+      "size": "",
+      "tags": [
+        "战术灯",
+        "LGPL-3.0"
+      ],
+      "desc": "给枪加战术灯 / 光源的扩展。",
+      "url": "https://modrinth.com/mod/tacz-x-guns-lights-addon",
+      "source_url": "",
+      "license": "LGPL-3.0-or-later",
+      "icon": "/assets/icons/tacz-x-guns-lights-addon.png",
+      "downloads": 1059189
+    },
+    {
+      "name": "[TACZ Addons] Daffa's Arsenal",
+      "category": "枪包",
+      "version": "1.20.1/1.21.1",
+      "author": "DaffaTheOne",
+      "size": "",
+      "tags": [
+        "枪包",
+        "CC-BY-NC-4.0"
+      ],
+      "desc": "Daffa's Arsenal：高质量枪包（CC-BY-NC-4.0）。",
+      "url": "https://modrinth.com/mod/daffasarsenal",
+      "source_url": "",
+      "license": "CC-BY-NC-4.0",
+      "icon": "/assets/icons/daffasarsenal.png",
+      "downloads": 1052939
+    },
+    {
+      "name": "Timeless and Classics Guns（经典版）",
+      "category": "核心",
+      "version": "1.16.5/1.18.2",
+      "author": "F1zeiL",
+      "size": "",
+      "tags": [
+        "枪械",
+        "GPL-3.0"
+      ],
+      "desc": "Timeless and Classics Guns：TaCZ 的前身 / 经典版枪械模组（GPL-3.0-or-later）。",
+      "url": "https://modrinth.com/mod/timeless-and-classics-guns",
+      "source_url": "https://github.com/ClumsyAlien/TimelessandClassics_Reforged",
+      "license": "GPL-3.0-or-later",
+      "icon": "/assets/icons/timeless-and-classics-guns.png",
+      "downloads": 916286
+    },
+    {
+      "name": "Elite X Quality Guns",
+      "category": "枪包",
+      "version": "1.18.2/1.19.2",
+      "author": "OzquerinGroup",
+      "size": "",
+      "tags": [
+        "枪包"
+      ],
+      "desc": "高画质枪械包。",
+      "url": "https://modrinth.com/mod/elite-x-quality-guns",
+      "source_url": "",
+      "license": "LicenseRef-All-Rights-Reserved",
+      "icon": "/assets/icons/elite-x-quality-guns.png",
+      "downloads": 857592
+    },
+    {
+      "name": "Combat Sense",
+      "category": "附属",
+      "version": "1.20.1/1.20.2",
+      "author": "jinglian666",
+      "size": "",
+      "tags": [
+        "战斗反馈",
+        "MIT"
+      ],
+      "desc": "客户端战斗反馈：命中 / 击杀标记、镜头震动（MIT）。",
+      "url": "https://modrinth.com/mod/combat-sense",
+      "source_url": "",
+      "license": "MIT",
+      "icon": "/assets/icons/combat-sense.png",
+      "downloads": 856196
+    },
+    {
+      "name": "TACZ Bullet Proof Enchant",
+      "category": "附属",
+      "version": "1.20.1",
+      "author": "zwachinabottle",
+      "size": "",
+      "tags": [
+        "附魔",
+        "MIT"
+      ],
+      "desc": "给装备加防弹附魔（MIT）。",
+      "url": "https://modrinth.com/mod/tacz-bullet-proof-enchant-add-on",
+      "source_url": "https://github.com/Zwachinabottle/BulletProofEnchantment/tree/main",
+      "license": "MIT",
+      "icon": "/assets/icons/tacz-bullet-proof-enchant-add-on.png",
+      "downloads": 588124
+    },
+    {
+      "name": "TaCZ-Labs",
+      "category": "附属",
+      "version": "1.20.1",
+      "author": "Txt-Text",
+      "size": "",
+      "tags": [
+        "实验室",
+        "GPL-3.0"
+      ],
+      "desc": "实验室主题扩展（GPL-3.0）。",
+      "url": "https://modrinth.com/mod/tacz-labs",
+      "source_url": "https://github.com/Txt-Text/TaCZ-Labs/",
+      "license": "GPL-3.0-only",
+      "icon": "/assets/icons/tacz-labs.png",
+      "downloads": 580298
+    },
+    {
+      "name": "[TACZ] Create: Precise Manufacturing",
+      "category": "附属",
+      "version": "1.18.2/1.19.2",
+      "author": "Type-32",
+      "size": "",
+      "tags": [
+        "机械动力",
+        "CC-BY-NC-SA-4.0"
+      ],
+      "desc": "机械动力 × TaCZ 的精密制造扩展（CC-BY-NC-SA-4.0）。",
+      "url": "https://modrinth.com/mod/precise-manufacturing",
+      "source_url": "https://github.com/CTRL-Neo-Studios/PreciseManufacturing",
+      "license": "CC-BY-NC-SA-4.0",
+      "icon": "/assets/icons/precise-manufacturing.png",
+      "downloads": 498618
+    },
+    {
+      "name": "[TACZ] DeltaForce Melee Pack",
+      "category": "枪包",
+      "version": "1.20.1",
+      "author": "xjqsh",
+      "size": "",
+      "tags": [
+        "近战"
+      ],
+      "desc": "三角洲行动近战武器包。",
+      "url": "https://modrinth.com/mod/deltaforce-melee-pack",
+      "source_url": "",
+      "license": "LicenseRef-All-Rights-Reserved",
+      "icon": "/assets/icons/deltaforce-melee-pack.png",
+      "downloads": 435872
+    },
+    {
+      "name": "TaCZ Additions",
+      "category": "附属",
+      "version": "1.20.1/1.21.1",
+      "author": "Raiiiden",
+      "size": "",
+      "tags": [
+        "扩展"
+      ],
+      "desc": "给 TaCZ 增加实用新功能。",
+      "url": "https://modrinth.com/mod/tacz-additions",
+      "source_url": "https://github.com/Raiiiden/TacZAdditions-1.20.1",
+      "license": "LicenseRef-All-Rights-Reserved",
+      "icon": "/assets/icons/tacz-additions.png",
+      "downloads": 402186
+    },
+    {
+      "name": "TACZ: Plus",
+      "category": "附属",
+      "version": "1.20.1",
+      "author": "corbinsmithtx21",
+      "size": "",
+      "tags": [
+        "合集",
+        "MIT"
+      ],
+      "desc": "TaCZ 增强合集（MIT）。",
+      "url": "https://modrinth.com/mod/tacz-plus",
+      "source_url": "",
+      "license": "MIT",
+      "icon": "/assets/icons/tacz-plus.png",
+      "downloads": 376164
+    },
+    {
+      "name": "TACZ: Durability",
+      "category": "附属",
+      "version": "1.19.2/1.20.1",
+      "author": "jeducklet",
+      "size": "",
+      "tags": [
+        "耐久"
+      ],
+      "desc": "给 TaCZ 枪械加上耐久度。",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/tacz-durability",
+      "source_url": "https://github.com/Corrinedev/gundurability",
+      "license": "",
+      "icon": "/assets/icons/tacz-durability.png",
+      "downloads": 7816870
+    },
+    {
+      "name": "TaCZ Ammo Query",
+      "category": "附属",
+      "version": "1.20.1",
+      "author": "Mira090",
+      "size": "",
+      "tags": [
+        "弹药"
+      ],
+      "desc": "查这颗子弹是哪把枪用的。",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/tacz-ammo-query",
+      "source_url": "",
+      "license": "",
+      "icon": "/assets/icons/tacz-ammo-query.png",
+      "downloads": 5601313
+    },
+    {
+      "name": "Fibers' Guns Pack",
+      "category": "枪包",
+      "version": "1.18.2/1.19.2",
+      "author": "Fibers",
+      "size": "",
+      "tags": [
+        "枪包"
+      ],
+      "desc": "Fibers' Guns Pack：又一款枪包。",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/fibers-guns-pack-for-tacz",
+      "source_url": "",
+      "license": "",
+      "icon": "/assets/icons/fibers-guns-pack-for-tacz.png",
+      "downloads": 3019818
+    },
+    {
+      "name": "Create: TaCZ Automation",
+      "category": "附属",
+      "version": "1.19.2/1.20.1",
+      "author": "TerraPixel",
+      "size": "",
+      "tags": [
+        "机械动力"
+      ],
+      "desc": "用机械动力自动生产 TaCZ 的物品。",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/create-tacz-automation",
+      "source_url": "",
+      "license": "",
+      "icon": "/assets/icons/create-tacz-automation.png",
+      "downloads": 2568671
+    },
+    {
+      "name": "[TaCZ] Endless Ammo",
+      "category": "附属",
+      "version": "1.18.2/1.19.2",
+      "author": "Barquito",
+      "size": "",
+      "tags": [
+        "弹药"
+      ],
+      "desc": "TaCZ 弹药库 / 无限弹药扩展。",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/tacz-endless-ammo",
+      "source_url": "",
+      "license": "",
+      "icon": "/assets/icons/tacz-endless-ammo.png",
+      "downloads": 3368440
+    },
+    {
+      "name": "Presence Footsteps: EFT",
+      "category": "资源包",
+      "version": "1.20/1.20.1",
+      "author": "4nomaly",
+      "size": "",
+      "tags": [
+        "音效",
+        "EFT"
+      ],
+      "desc": "把脚步声换成《逃离塔科夫》风格。",
+      "url": "https://modrinth.com/resourcepack/presence-footsteps-eft",
+      "source_url": "",
+      "license": "LicenseRef-All-Rights-Reserved",
+      "icon": "/assets/icons/presence-footsteps-eft.png",
+      "downloads": 461347
+    },
+    {
+      "name": "Tarkovchanin GUI",
+      "category": "资源包",
+      "version": "1.20.1",
+      "author": "Timothaty",
+      "size": "",
+      "tags": [
+        "界面",
+        "EFT"
+      ],
+      "desc": "EFT 风格的界面和音效。",
+      "url": "https://modrinth.com/resourcepack/tarkovchanin-gui",
+      "source_url": "",
+      "license": "LicenseRef-All-Rights-Reserved",
+      "icon": "/assets/icons/tarkovchanin-gui.png",
+      "downloads": 8849
+    },
+    {
+      "name": "Green TaCZ Crosshair",
+      "category": "资源包",
+      "version": "",
+      "author": "H_Silverfish",
+      "size": "",
+      "tags": [
+        "准星"
+      ],
+      "desc": "把 TaCZ 准星改成绿色。",
+      "url": "https://www.curseforge.com/minecraft/texture-packs/green-tacz-crosshair",
+      "source_url": "",
+      "license": "",
+      "icon": "/assets/icons/green-tacz-crosshair.png",
+      "downloads": 375
+    },
+    {
+      "name": "重工铸造 · TACZ 官包（网易）",
       "category": "枪包",
       "version": "",
-      "author": "",
+      "author": "红石公司",
       "size": "",
-      "tags": ["枪包", "示例"],
-      "desc": "按 TaCZ 枪包格式收录的扩展内容。示例条目：下载链接待补。",
-      "url": ""
+      "tags": [
+        "网易",
+        "模组码 5855664"
+      ],
+      "desc": "网易我的世界·红石公司「重工铸造」TACZ 官包：获 TaCZ 主创团队授权，2667 人评分 4.6，获取 10W+。游戏内搜模组码 5855664。",
+      "url": "",
+      "source_url": "",
+      "license": "",
+      "icon": "",
+      "downloads": null
     },
     {
-      "name": "示例配件 / 资源包",
-      "category": "其他",
+      "name": "冲锋陷阵 · Charge Into Battle（网易）",
+      "category": "枪包",
       "version": "",
-      "author": "",
+      "author": "红石公司",
       "size": "",
-      "tags": ["示例"],
-      "desc": "配件、弹药、音效、资源包等杂项条目占位。示例条目：下载链接待补。",
-      "url": ""
+      "tags": [
+        "网易",
+        "模组码 5066162"
+      ],
+      "desc": "红石公司「冲锋陷阵」（原作 LESHuan_20乐栓），4505 人评分 4.6，获取 10W+。游戏内搜模组码 5066162。",
+      "url": "",
+      "source_url": "",
+      "license": "",
+      "icon": "",
+      "downloads": null
+    },
+    {
+      "name": "麦块夫行动 · EFT 战术（网易）",
+      "category": "枪包",
+      "version": "",
+      "author": "红石公司",
+      "size": "",
+      "tags": [
+        "网易",
+        "模组码 5592323",
+        "EFT"
+      ],
+      "desc": "红石军械·麦块夫行动：战术道具、空中炮艇，获取 5W+。游戏内搜模组码 5592323。",
+      "url": "",
+      "source_url": "",
+      "license": "",
+      "icon": "",
+      "downloads": null
     }
   ]
 }

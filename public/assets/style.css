@@ -50,6 +50,7 @@ main { flex: 1 0 auto }
 .mod-card { background: var(--tacz-panel); border: 1px solid var(--tacz-line); border-radius: 14px; }
 .mod-card:hover { border-color: #3a4757; }
 .mod-card .card-title { line-height: 1.35; }
+.mod-icon { width: 40px; height: 40px; border-radius: 10px; object-fit: cover; flex-shrink: 0; background: #1a1d22; }
 .mod-tag { font-size: .72rem; font-weight: 500; background: rgba(255,255,255,.06); color: #9fb0c0; border: 1px solid var(--tacz-line); border-radius: 6px; padding: .25em .55em; }
 .mod-meta { color: #6e7b88; }
 

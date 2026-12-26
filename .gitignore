@@ -4,3 +4,4 @@ dist/
 tools/cf.env
 reports/
 assets-inbox/
+.venv

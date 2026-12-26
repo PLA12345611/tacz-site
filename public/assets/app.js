@@ -51,7 +51,10 @@
       var tags = (m.tags || []).map(function (t) {
         return '<span class="mod-tag">#' + esc(t) + "</span>";
       }).join(" ");
-      var meta = [m.author ? "by " + m.author : "", m.size || ""].filter(Boolean).join(" · ");
+      var dl = "";
+      if (m.downloads) dl = (m.downloads >= 1e6 ? (m.downloads / 1e6).toFixed(1) + "M" : Math.round(m.downloads / 1e3) + "k") + " 下载";
+      var meta = [m.author ? "by " + m.author : "", m.size || "", dl].filter(Boolean).join(" · ");
+      var srcBtn = m.source_url ? '<a class="btn btn-outline-secondary btn-sm flex-shrink-0" href="' + esc(m.source_url) + '" target="_blank" rel="noopener nofollow" title="源码"><i class="bi bi-code-slash"></i></a>' : "";
       var btn = m.url
         ? '<a class="btn btn-warning btn-sm fw-semibold flex-shrink-0" href="' + esc(m.url) + '" target="_blank" rel="noopener nofollow"><i class="bi bi-box-arrow-up-right me-1"></i>下载</a>'
         : '<span class="btn btn-outline-secondary btn-sm flex-shrink-0 disabled"><i class="bi bi-hourglass-split me-1"></i>待补</span>';
@@ -61,6 +64,7 @@
         + '<article class="card mod-card h-100">'
         + '<div class="card-body d-flex flex-column">'
         + '<div class="d-flex align-items-start gap-2 mb-2">'
+        + (m.icon ? '<img class="mod-icon" src="' + esc(m.icon) + '" alt="" width="40" height="40" loading="lazy">' : "")
         + '<h2 class="h6 fw-semibold mb-0 card-title">' + esc(m.name) + "</h2>"
         + (m.version ? '<span class="badge text-bg-secondary ms-auto flex-shrink-0">' + esc(m.version) + "</span>" : "")
         + "</div>"
@@ -71,6 +75,7 @@
         + '<p class="card-text small text-secondary mb-3">' + esc(m.desc || "") + "</p>"
         + '<div class="mt-auto d-flex align-items-center gap-2 pt-1">'
         + '<span class="mod-meta small text-truncate">' + esc(meta) + "</span>"
+        + srcBtn
         + btn
         + "</div>"
         + "</div></article></div>";
